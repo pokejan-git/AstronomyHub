@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constellations · AstronomyHub</title>
+  <meta name="description" content="The 88 constellations: how the night sky is organized, the zodiac, how to find Polaris and Orion, and the stories behind the star patterns.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='%23ffb347'/><ellipse cx='50' cy='50' rx='48' ry='14' fill='none' stroke='%235ad1ff' stroke-width='6' transform='rotate(-18 50 50)'/></svg>">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Astronomy<span>Hub</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="solar-system.html">Solar System</a>
+        <a href="galaxies.html">Deep Space</a>
+        <a href="space-missions.html">Exploration</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <span class="page-orb orb-constellations" aria-hidden="true"></span>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span aria-hidden="true">/</span><span>Constellations</span>
+        </nav>
+        <h1>Constellations</h1>
+        <p class="lead">The 88 official star patterns, how to read the night sky, and the ancient stories behind the pictures we trace among the stars.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="page-figure reveal">
+        <img src="../images/constellations.jpg" alt="Star chart of the Orion constellation with Betelgeuse, Rigel and the Orion Nebula (illustration)" loading="eager" decoding="async">
+        <figcaption><span class="figure-title">Orion and the Milky Way (Illustration)</span><span class="figure-credit">AstronomyHub illustration</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="container content">
+      <section class="stat-grid reveal">
+        <div class="stat-card"><div class="value">88</div><div class="label">Official constellations</div></div>
+        <div class="stat-card"><div class="value">13</div><div class="label">Constellations on the ecliptic</div></div>
+        <div class="stat-card"><div class="value">~6,000</div><div class="label">Naked-eye stars across the whole sky</div></div>
+        <div class="stat-card"><div class="value">1928</div><div class="label">Year IAU fixed the boundaries</div></div>
+      </section>
+
+      <article class="article">
+        <h2>What is a constellation?</h2>
+        <p>A constellation is an officially defined region of the night sky, not just a picture drawn between stars. In 1922 the International Astronomical Union adopted a list of <strong>88 constellations</strong> covering the entire celestial sphere, and in 1928 it fixed their exact boundaries, so that every point in the sky belongs to exactly one constellation.</p>
+        <p>Many constellations contain <strong>asterisms</strong> — familiar patterns that are not themselves official constellations. The Big Dipper, the Northern Cross and the Summer Triangle are all asterisms. Crucially, the stars in a constellation are usually at wildly different distances; they only form a pattern from our particular vantage point in the Milky Way.</p>
+
+        <h2>The zodiac and the ecliptic</h2>
+        <p>The <strong>ecliptic</strong> is the apparent yearly path of the Sun across the sky, which is really a reflection of Earth's orbit. The Moon and the planets also stay close to this line. The constellations the ecliptic passes through make up the <strong>zodiac</strong>. Tradition recognizes 12 signs, but the Sun actually crosses <strong>13</strong> constellations — including <strong>Ophiuchus</strong>, the serpent-bearer, between late November and mid-December. Because Earth's axis slowly wobbles (precession), the zodiac signs no longer line up with the constellations they were named for millennia ago.</p>
+
+        <h2>Reading the night sky</h2>
+        <p>As Earth rotates and orbits the Sun, different parts of the sky come into view through the year. Orion dominates northern winter evenings; Scorpius and Cygnus belong to summer; Pegasus and Cassiopeia return in autumn. Observers in the southern hemisphere see an entirely different set of landmarks, including the Southern Cross (Crux) and the two Clouds of Magellan.</p>
+        <p>Star brightness is measured on the <strong>magnitude</strong> scale, where smaller numbers mean brighter stars. Sirius, the brightest star in the night sky, shines at magnitude −1.46; the faintest stars visible to dark-adapted eyes are around magnitude 6.5. Light pollution can hide everything fainter than magnitude 3 or 4 in a city sky.</p>
+
+        <h2>Finding your way</h2>
+        <ul>
+          <li><strong>Polaris, the North Star:</strong> find the Big Dipper in Ursa Major, follow the two stars at the end of its bowl about five times their separation, and you arrive at Polaris. It sits almost exactly above Earth's north pole, so it barely moves as the sky turns.</li>
+          <li><strong>Orion:</strong> look for three bright stars in a nearly straight line — Orion's Belt. Below hangs the Orion Nebula; above-right is reddish Betelgeuse, and below-left is blue-white Rigel.</li>
+          <li><strong>The Southern Cross:</strong> the long axis of Crux points toward the south celestial pole — handy, since there is no bright southern "pole star."</li>
+          <li><strong>Star hopping:</strong> use bright, familiar stars as stepping stones to fainter targets, the same technique astronomers use to star-hop from the Big Dipper to galaxies like M81 and M82.</li>
+        </ul>
+
+        <h2>Famous constellations</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Constellation</th><th>Meaning</th><th>Best season (N. hemisphere)</th><th>Notable feature</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Orion</strong></td><td>The Hunter</td><td>Winter</td><td>Betelgeuse, Rigel and the Orion Nebula</td></tr>
+              <tr><td><strong>Ursa Major</strong></td><td>The Great Bear</td><td>Spring</td><td>Contains the Big Dipper asterism</td></tr>
+              <tr><td><strong>Ursa Minor</strong></td><td>The Little Bear</td><td>All year (north)</td><td>Home of Polaris, the North Star</td></tr>
+              <tr><td><strong>Cassiopeia</strong></td><td>The Queen</td><td>Autumn</td><td>A distinctive W or M shape</td></tr>
+              <tr><td><strong>Scorpius</strong></td><td>The Scorpion</td><td>Summer</td><td>Red supergiant Antares at its heart</td></tr>
+              <tr><td><strong>Cygnus</strong></td><td>The Swan</td><td>Summer</td><td>The Northern Cross and the Milky Way's star clouds</td></tr>
+              <tr><td><strong>Leo</strong></td><td>The Lion</td><td>Spring</td><td>A backwards question mark ("the Sickle")</td></tr>
+              <tr><td><strong>Crux</strong></td><td>The Southern Cross</td><td>Southern autumn</td><td>Smallest constellation; points to the south pole</td></tr>
+              <tr><td><strong>Taurus</strong></td><td>The Bull</td><td>Winter</td><td>Bright Aldebaran and the Pleiades star cluster</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note"><strong>Did you know?</strong> All 88 constellation names are Latin, but many trace back far earlier — Orion, Taurus and Scorpius were already recognized by Babylonian astronomers more than 3,000 years ago.</div>
+      </article>
+
+      <nav class="related reveal" aria-label="Related topics">
+        <h2>Keep exploring</h2>
+        <div class="chips">
+          <a class="chip" href="stars.html">Stars</a>
+          <a class="chip" href="nebulae.html">Nebulae</a>
+          <a class="chip" href="galaxies.html">Galaxies</a>
+          <a class="chip" href="space-telescopes.html">Space Telescopes</a>
+          <a class="chip" href="solar-system.html">The Solar System</a>
+        </div>
+      </nav>
+    </div>
+
+    <section class="container catalog-section" id="constellation-explorer" aria-labelledby="constellation-explorer-title">
+      <div class="section-head">
+        <span class="section-kicker">Data explorer</span>
+        <h2 id="constellation-explorer-title">Explore all 88 constellations</h2>
+        <p>Every officially recognized constellation, with its meaning, brightest star, best deep-sky highlights and a note on its story. Search by name, star or object, then narrow the list by sky and zodiac.</p>
+      </div>
+      <div class="catalog" id="constellation-catalog"></div>
+      <p class="catalog-note">Constellation names, abbreviations and boundaries follow the International Astronomical Union. Hemisphere labels are approximate: equatorial constellations straddle the celestial equator and are visible from most of the world.</p>
+    </section>
+
+    <section class="container catalog-section" id="seasonal-guide" aria-labelledby="seasonal-guide-title">
+      <div class="section-head">
+        <span class="section-kicker">Sky calendar</span>
+        <h2 id="seasonal-guide-title">A year of constellations</h2>
+        <p>The sky changes with the seasons because Earth orbits the Sun. These are the landmarks of the evening sky for Northern Hemisphere observers; southern observers see them upside down and at opposite times of year.</p>
+      </div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>Winter · December–February</h3>
+          <p>The brightest season of all, anchored by Orion and his hunting dogs.</p>
+          <ul>
+            <li><strong>Orion</strong> — Betelgeuse, Rigel, the Belt and the Orion Nebula</li>
+            <li><strong>Taurus</strong> — Aldebaran, the Hyades and the Pleiades</li>
+            <li><strong>Gemini</strong> — Castor and Pollux, plus the Geminid meteors</li>
+            <li><strong>Canis Major</strong> — Sirius, the brightest star in the night sky</li>
+            <li><strong>Auriga</strong> — golden Capella, the sixth-brightest star</li>
+          </ul>
+        </article>
+        <article class="guide-card">
+          <h3>Spring · March–May</h3>
+          <p>Follow the arc of the Big Dipper to two of the sky's brightest stars.</p>
+          <ul>
+            <li><strong>Ursa Major</strong> — the Big Dipper and galaxies M81 and M82</li>
+            <li><strong>Leo</strong> — the Sickle asterism and bright Regulus</li>
+            <li><strong>Boötes</strong> — Arcturus, brightest star of the north</li>
+            <li><strong>Virgo</strong> — Spica and the vast Virgo galaxy cluster</li>
+            <li><strong>Coma Berenices</strong> — the Black Eye Galaxy and Coma Cluster</li>
+          </ul>
+        </article>
+        <article class="guide-card">
+          <h3>Summer · June–August</h3>
+          <p>The Milky Way arches overhead, richest toward the galactic centre.</p>
+          <ul>
+            <li><strong>Cygnus</strong> — Deneb and the Northern Cross</li>
+            <li><strong>Lyra</strong> — Vega and the Ring Nebula (M57)</li>
+            <li><strong>Aquila</strong> — Altair, completing the Summer Triangle</li>
+            <li><strong>Scorpius</strong> — red Antares and the Rho Ophiuchi clouds</li>
+            <li><strong>Sagittarius</strong> — the Teapot, the Lagoon Nebula and the galactic centre</li>
+          </ul>
+        </article>
+        <article class="guide-card">
+          <h3>Autumn · September–November</h3>
+          <p>The Great Square of Pegasus opens the door to the Andromeda Galaxy.</p>
+          <ul>
+            <li><strong>Pegasus</strong> — the Great Square and the globular cluster M15</li>
+            <li><strong>Andromeda</strong> — M31, the nearest large spiral galaxy</li>
+            <li><strong>Cassiopeia</strong> — the W shape and the Heart Nebula</li>
+            <li><strong>Perseus</strong> — the Double Cluster and the Perseid radiant</li>
+            <li><strong>Pisces</strong> — the vernal equinox and the circlet asterism</li>
+          </ul>
+        </article>
+      </div>
+      <div class="note"><strong>Southern skies:</strong> from below the equator the year looks different. Crux, Centaurus and the two Magellanic Clouds dominate the far south, while Orion appears upside down and spring constellations rise in autumn.</div>
+    </section>
+
+    <section class="container catalog-section" id="constellation-origins" aria-labelledby="constellation-origins-title">
+      <div class="section-head">
+        <span class="section-kicker">Origins</span>
+        <h2 id="constellation-origins-title">Where the 88 came from</h2>
+        <p>The modern list is a palimpsest: ancient Mesopotamian and Greek figures, Renaissance star atlases, and the practical needs of 17th- and 18th-century astronomers all contribute.</p>
+      </div>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>The ancient 48</h3>
+          <p>Ptolemy's <em>Almagest</em> (2nd century AD) catalogued 48 constellations, preserving figures already centuries old in Babylonian and Greek tradition — Orion, Taurus, Ursa Major, Scorpius and many more.</p>
+        </article>
+        <article class="guide-card">
+          <h3>The navigators' birds</h3>
+          <p>Dutch sailors charting the southern sky in 1595–1597 gave us the birds and sea creatures of the far south: Pavo, Grus, Phoenix, Dorado, Tucana, Musca, Apus, Chamaeleon and Volans.</p>
+        </article>
+        <article class="guide-card">
+          <h3>Lacaille's instruments</h3>
+          <p>From the Cape of Good Hope, Nicolas-Louis de Lacaille mapped the southern sky and named 14 constellations after scientific instruments, including Telescopium, Microscopium, Antlia and Octans.</p>
+        </article>
+        <article class="guide-card">
+          <h3>Hevelius and the moderns</h3>
+          <p>Johannes Hevelius added faint northern figures such as Canes Venatici, Lacerta, Leo Minor, Lynx, Scutum, Sextans and Vulpecula in 1687; Camelopardalis and Monoceros came from Plancius a few decades earlier.</p>
+        </article>
+      </div>
+      <p class="catalog-note">The IAU adopted the 88-constellation list in 1922 and fixed exact boundaries in 1928, so every point in the sky belongs to exactly one constellation. Argo Navis was the largest ancient constellation until Lacaille split it into Carina (keel), Puppis (stern) and Vela (sails), with Pyxis added nearby.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Astronomy<span>Hub</span></span>
+        </a>
+        <p>An offline field guide to the cosmos — from our Solar System to the edge of the observable universe.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Our Neighborhood</h4>
+        <a href="solar-system.html">The Solar System</a>
+        <a href="sun.html">The Sun</a>
+        <a href="planets.html">Planets</a>
+        <a href="dwarf-planets.html">Dwarf Planets</a>
+        <a href="moons.html">Moons</a>
+        <a href="asteroids-comets.html">Asteroids &amp; Comets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Deep Space</h4>
+        <a href="stars.html">Stars</a>
+        <a href="neutron-stars.html">Neutron Stars</a>
+        <a href="black-holes.html">Black Holes</a>
+        <a href="galaxies.html">Galaxies</a>
+        <a href="quasars.html">Quasars</a>
+        <a href="nebulae.html">Nebulae</a>
+        <a href="gravitational-waves.html">Gravitational Waves</a>
+        <a href="dark-matter.html">Dark Matter</a>
+        <a href="cosmology.html">Cosmology</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="constellations.html">Constellations</a>
+        <a href="exoplanets.html">Exoplanets</a>
+        <a href="astrobiology.html">Life Beyond Earth</a>
+        <a href="astronomy-history.html">History of Astronomy</a>
+        <a href="space-missions.html">Space Missions</a>
+        <a href="space-telescopes.html">Space Telescopes</a>
+      </div>
+      <div class="footer-col">
+        <h4>Frontier Theory</h4>
+        <a href="warp-drive.html">Warp Drive</a>
+        <a href="wormholes.html">Wormholes</a>
+        <a href="time-travel.html">Time Travel</a>
+        <a href="multiverse.html">Multiverse</a>
+        <a href="quantum-gravity.html">Quantum Gravity</a>
+        <a href="dyson-spheres.html">Dyson Spheres</a>
+        <a href="simulation-hypothesis.html">Simulation</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 AstronomyHub. For curious minds everywhere.</p>
+      <p>Facts compiled from public NASA, ESA &amp; IAU sources.</p>
+    </div>
+  </footer>
+
+  <script src="../js/constellations-data.js"></script>
+  <script src="../js/catalogs.js"></script>
+  <script src="../js/astro-ai-kb.js"></script>
+  <script src="../js/astro-ai.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmology · AstronomyHub</title>
+  <meta name="description" content="Cosmology explained: the Big Bang, the cosmic microwave background, dark matter, dark energy, the expansion of the universe and its possible fate.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='%23ffb347'/><ellipse cx='50' cy='50' rx='48' ry='14' fill='none' stroke='%235ad1ff' stroke-width='6' transform='rotate(-18 50 50)'/></svg>">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Astronomy<span>Hub</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="solar-system.html">Solar System</a>
+        <a href="galaxies.html">Deep Space</a>
+        <a href="space-missions.html">Exploration</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <span class="page-orb orb-cosmology" aria-hidden="true"></span>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span aria-hidden="true">/</span><span>Cosmology</span>
+        </nav>
+        <h1>Cosmology</h1>
+        <p class="lead">The Big Bang, dark energy and the 13.8-billion-year story of the universe itself — from the first instant to its ultimate fate.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="page-figure reveal">
+        <img src="../images/cosmology.jpg" alt="Best Map Ever of the Universe" loading="eager" decoding="async">
+        <figcaption><span class="figure-title">Best Map Ever of the Universe</span><span class="figure-credit">NASA / JPL</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="container content">
+      <section class="stat-grid reveal">
+        <div class="stat-card"><div class="value">13.8B yrs</div><div class="label">Age of the universe</div></div>
+        <div class="stat-card"><div class="value">~93B ly</div><div class="label">Observable universe diameter</div></div>
+        <div class="stat-card"><div class="value">68%</div><div class="label">Dark energy</div></div>
+        <div class="stat-card"><div class="value">27%</div><div class="label">Dark matter</div></div>
+        <div class="stat-card"><div class="value">5%</div><div class="label">Ordinary matter</div></div>
+      </section>
+
+      <article class="article">
+        <h2>What is cosmology?</h2>
+        <p>Cosmology is the study of the universe as a whole: its origin, structure, evolution and fate. Modern cosmology rests on one remarkable observation — on the largest scales, the universe looks the same everywhere and in every direction. This <strong>cosmological principle</strong> lets physicists describe the entire cosmos with a handful of equations. Einstein's general relativity is the framework; the data come from telescopes scanning every wavelength of light.</p>
+
+        <h2>The Big Bang</h2>
+        <p>The Big Bang is the leading scientific description of how the universe began — not as an explosion of matter into empty space, but as an expansion of space itself from an extremely hot, dense state. Georges Lemaître proposed the idea in 1927, and Edwin Hubble's observations two years later showed that distant galaxies are receding from us. Extrapolating backward, all matter and energy were once concentrated in a state of unimaginable temperature and density. The name "Big Bang," incidentally, was coined by rival Fred Hoyle and intended to be dismissive.</p>
+
+        <h2>Four pillars of evidence</h2>
+        <ul>
+          <li><strong>The cosmic microwave background (CMB):</strong> discovered by Penzias and Wilson in 1965, this faint microwave glow fills the entire sky. It is the afterglow of the hot early universe, released when the cosmos first became transparent, and its temperature today is just 2.725 K above absolute zero.</li>
+          <li><strong>The expansion of the universe:</strong> galaxies move away from one another, and the farther a galaxy is, the faster it recedes (Hubble's law). Space itself is stretching between them.</li>
+          <li><strong>Primordial elements:</strong> the observed abundances of hydrogen, helium and trace lithium match predictions of nuclear reactions in the first minutes.</li>
+          <li><strong>Large-scale structure:</strong> the web of galaxy clusters, filaments and voids grew from tiny density fluctuations seen in the CMB.</li>
+        </ul>
+
+        <h2>Timeline of the universe</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Time after Big Bang</th><th>What happened</th></tr></thead>
+            <tbody>
+              <tr><td><strong>&lt; 10⁻⁴³ s</strong></td><td>The Planck epoch — known physics breaks down; quantum gravity would be needed</td></tr>
+              <tr><td><strong>~10⁻³⁶ s</strong></td><td>Cosmic inflation: space expands exponentially, smoothing and flattening the universe</td></tr>
+              <tr><td><strong>~1 millionth of a second</strong></td><td>Quarks bind into protons and neutrons; matter and antimatter annihilate</td></tr>
+              <tr><td><strong>3–20 minutes</strong></td><td>Big Bang nucleosynthesis forges hydrogen, helium and a little lithium</td></tr>
+              <tr><td><strong>380,000 years</strong></td><td>Recombination: electrons join nuclei, the universe becomes transparent, releasing the CMB</td></tr>
+              <tr><td><strong>~100–200 million years</strong></td><td>The first stars ignite; the cosmic dark ages end</td></tr>
+              <tr><td><strong>~1 billion years</strong></td><td>Early galaxies and galaxy clusters assemble</td></tr>
+              <tr><td><strong>13.8 billion years</strong></td><td>Today — a universe of some two trillion galaxies</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Dark matter and dark energy</h2>
+        <p>Everything we can see — stars, gas, dust, planets, people — accounts for only about <strong>5 percent</strong> of the universe's energy content. Roughly <strong>27 percent</strong> is <strong>dark matter</strong>, a substance that does not emit or absorb light but exerts gravity. We infer it from the way galaxies rotate too fast for their visible mass, from the bending of light around clusters (gravitational lensing), and from the growth of cosmic structure. Its true nature remains one of physics' greatest mysteries.</p>
+        <p>The remaining <strong>68 percent</strong> is <strong>dark energy</strong>, a mysterious pressure driving the accelerated expansion of space. It was discovered in 1998 through observations of distant supernovae, a finding that won the 2011 Nobel Prize in Physics. The simplest explanation is Einstein's cosmological constant — an energy inherent to space itself — but the measured value is astonishingly hard to reconcile with quantum theory.</p>
+
+        <h2>Open questions and the fate of the universe</h2>
+        <p>Cosmology is far from finished. Measurements of the expansion rate disagree depending on the method — the "Hubble tension" — hinting that our standard model (Lambda-CDM) may be incomplete. The nature of dark matter and dark energy, the origin of inflation, and why the universe contains matter at all are all active frontiers.</p>
+        <p>What happens in the far future depends on dark energy. If it remains constant, the universe will keep expanding forever, galaxies will drift out of view, star formation will cease, and the cosmos will approach a cold, dark <strong>heat death</strong>. Other models allow a "Big Rip" or a future collapse, but current data favor eternal expansion.</p>
+
+        <div class="note"><strong>Did you know?</strong> The observable universe is about 93 billion light-years across, even though it is only 13.8 billion years old. Space has stretched while light was traveling, and every galaxy we see has moved much farther away since its light departed.</div>
+      </article>
+
+      <nav class="related reveal" aria-label="Related topics">
+        <h2>Keep exploring</h2>
+        <div class="chips">
+          <a class="chip" href="galaxies.html">Galaxies</a>
+          <a class="chip" href="black-holes.html">Black Holes</a>
+          <a class="chip" href="stars.html">Stars</a>
+          <a class="chip" href="space-telescopes.html">Space Telescopes</a>
+          <a class="chip" href="exoplanets.html">Exoplanets</a>
+        </div>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Astronomy<span>Hub</span></span>
+        </a>
+        <p>An offline field guide to the cosmos — from our Solar System to the edge of the observable universe.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Our Neighborhood</h4>
+        <a href="solar-system.html">The Solar System</a>
+        <a href="sun.html">The Sun</a>
+        <a href="planets.html">Planets</a>
+        <a href="dwarf-planets.html">Dwarf Planets</a>
+        <a href="moons.html">Moons</a>
+        <a href="asteroids-comets.html">Asteroids &amp; Comets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Deep Space</h4>
+        <a href="stars.html">Stars</a>
+        <a href="neutron-stars.html">Neutron Stars</a>
+        <a href="black-holes.html">Black Holes</a>
+        <a href="galaxies.html">Galaxies</a>
+        <a href="quasars.html">Quasars</a>
+        <a href="nebulae.html">Nebulae</a>
+        <a href="gravitational-waves.html">Gravitational Waves</a>
+        <a href="dark-matter.html">Dark Matter</a>
+        <a href="cosmology.html">Cosmology</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="constellations.html">Constellations</a>
+        <a href="exoplanets.html">Exoplanets</a>
+        <a href="astrobiology.html">Life Beyond Earth</a>
+        <a href="astronomy-history.html">History of Astronomy</a>
+        <a href="space-missions.html">Space Missions</a>
+        <a href="space-telescopes.html">Space Telescopes</a>
+      </div>
+      <div class="footer-col">
+        <h4>Frontier Theory</h4>
+        <a href="warp-drive.html">Warp Drive</a>
+        <a href="wormholes.html">Wormholes</a>
+        <a href="time-travel.html">Time Travel</a>
+        <a href="multiverse.html">Multiverse</a>
+        <a href="quantum-gravity.html">Quantum Gravity</a>
+        <a href="dyson-spheres.html">Dyson Spheres</a>
+        <a href="simulation-hypothesis.html">Simulation</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 AstronomyHub. For curious minds everywhere.</p>
+      <p>Facts compiled from public NASA, ESA &amp; IAU sources.</p>
+    </div>
+  </footer>
+
+  <script src="../js/astro-ai-kb.js"></script>
+  <script src="../js/astro-ai.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
