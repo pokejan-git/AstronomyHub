@@ -17,7 +17,7 @@
 
 *{box-sizing:border-box}
 
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:hidden}
 
 body{
   margin:0;
@@ -31,7 +31,10 @@ body{
   min-height:100vh;
   line-height:1.6;
   -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
 }
+
+img,svg,video{max-width:100%;height:auto}
 
 ::selection{background:rgba(90,209,255,.35);color:#fff}
 
@@ -344,7 +347,7 @@ a{color:var(--accent);text-decoration:none}
 
 .topic-grid{
   display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+  grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));
   gap:18px;
 }
 
@@ -952,25 +955,38 @@ td strong{color:var(--text)}
 @media (max-width:900px){
   .page-orb{display:none}
   .footer-grid{grid-template-columns:1.6fr 1fr 1fr}
+  .hero-stats .stat-pill{flex:1 1 180px}
 }
 
 @media (max-width:720px){
-  .site-nav{gap:14px}
-  .site-nav a{font-size:.82rem}
+  .site-header:not(.nav-enhanced) .site-nav{gap:14px}
+  .site-header:not(.nav-enhanced) .site-nav a{font-size:.82rem}
   .hero{padding:64px 0 20px}
   .hero-orb{opacity:.35}
+  .hero-orb.a{width:220px;height:220px;left:-10px;top:90px}
+  .hero-orb.b{width:180px;height:180px;right:-10px;top:220px}
   .content{max-width:none}
   .footer-grid{grid-template-columns:1fr 1fr;gap:26px}
 }
 
 @media (max-width:520px){
+  .container{padding:0 16px}
   .brand-name{display:none}
-  .site-nav{gap:12px;overflow-x:auto}
-  .site-nav a{white-space:nowrap;font-size:.8rem}
-  .hero-stats .stat-pill{flex:1 1 40%}
-  .toolbox{padding:12px}
+  .site-header.nav-enhanced .brand-name,
+  .site-footer .brand-name{display:inline}
+  .site-header:not(.nav-enhanced) .site-nav{gap:12px;overflow-x:auto}
+  .hero{padding:56px 0 18px}
+  .hero-lead{font-size:1rem}
+  .hero-stats{gap:10px}
+  .hero-stats .stat-pill{flex:1 1 calc(50% - 10px);min-width:0;padding:12px 14px}
+  .stat-pill strong{font-size:1.05rem}
+  .search{flex-basis:100%;min-width:0}
+  .toolbox{padding:12px;gap:10px}
+  .filters{width:100%}
+  .filter-btn{flex:1 1 auto;text-align:center}
   .footer-grid{grid-template-columns:1fr}
   .fact-panel{padding:28px 22px}
+  .fact-text{font-size:1.05rem}
   .stat-grid{grid-template-columns:1fr 1fr}
 }
 
@@ -1669,7 +1685,7 @@ td strong{color:var(--text)}
 
 .gallery-grid{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
+  grid-template-columns:repeat(4,minmax(0,1fr));
   gap:14px;
   margin-top:26px;
 }

@@ -71,8 +71,13 @@
     if (!lastTs) lastTs = ts;
     var dt = ts - lastTs;
     lastTs = ts;
-    if (running) simMs += dt * speed;
+    if (running) {
+      if (speed === 1) simMs = Date.now();
+      else simMs += dt * speed;
+    }
     var now = new Date(simMs);
+    var view = window._orreryView || 'all';
+    var scaleMode = window._orreryScale || 'balanced';
 
     var ctx = canvas.getContext('2d');
     var w = canvas.width, h = canvas.height;
@@ -90,9 +95,6 @@
       var sy = ((i * 53) % h);
       ctx.fillRect(sx, sy, (i%3===0?2:1), (i%3===0?2:1));
     }
-
-    var view = window._orreryView || 'all';
-    var scaleMode = window._orreryScale || 'balanced';
     var shown = (view === 'inner') ? planets.filter(function(p){ return p.a < 2; }) : planets;
     var maxAU = (view === 'inner') ? 1.7 : 32;
     function scale(au){
@@ -161,7 +163,11 @@
     var scaleSel = document.getElementById('orrery-scale');
     window._orreryView = (viewSel && viewSel.value) || 'all';
     window._orreryScale = (scaleSel && scaleSel.value) || 'balanced';
-    if (speedSel) speedSel.addEventListener('change', function(){ speed = Number(speedSel.value) || 1; });
+    if (speedSel) speedSel.addEventListener('change', function(){
+      var next = Number(speedSel.value) || 1;
+      if (next === 1) simMs = Date.now();
+      speed = next;
+    });
     if (viewSel) viewSel.addEventListener('change', function(){ window._orreryView = viewSel.value; });
     if (scaleSel) scaleSel.addEventListener('change', function(){ window._orreryScale = scaleSel.value; });
     if (playBtn) playBtn.addEventListener('click', function(){ running = !running; playBtn.textContent = running ? 'Pause' : 'Play'; });
