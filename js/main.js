@@ -403,25 +403,19 @@
     var factText = document.getElementById("fact-text");
     if (!factText) return;
 
-    var facts = [
-      "The Sun contains 99.86% of all the mass in the Solar System. Everything else â€” planets, moons, asteroids and comets â€” makes up just 0.14%.",
-      "A day on Venus lasts about 243 Earth days, which is longer than a year on Venus (about 225 Earth days). Venus also spins backwards.",
-      "There are more stars in the observable universe than grains of sand on every beach on Earth â€” an estimated 10Â²Â² to 10Â²â´ stars.",
-      "Neutron stars are so dense that a single teaspoon of their material would weigh billions of tonnes on Earth.",
-      "Light from the Sun takes about 8 minutes and 20 seconds to reach Earth, so you always see the Sun as it was 8 minutes ago.",
-      "Saturn's average density is lower than water's. Given a bathtub large enough, the planet would float.",
-      "The observable universe is about 93 billion light-years across, even though it is only 13.8 billion years old.",
-      "Olympus Mons on Mars is the tallest volcano in the Solar System â€” roughly 22 km high, about two and a half times the height of Mount Everest.",
-      "Footprints left by Apollo astronauts on the Moon could survive for millions of years, because there is no wind or rain to erase them.",
-      "Jupiter is more massive than all the other planets in the Solar System combined â€” by about two and a half times.",
-      "The Boomerang Nebula, at roughly one degree above absolute zero, is the coldest known natural place in the universe â€” colder than empty space itself.",
-      "A year on Neptune lasts about 165 Earth years. It has completed just one orbit of the Sun since its discovery in 1846.",
-      "The Andromeda Galaxy is approaching the Milky Way at about 110 km per second and will merge with it in roughly 4 to 5 billion years.",
-      "Sound cannot travel through space because there is no medium for it to travel through â€” space is a near-perfect vacuum.",
-      "Every second, the Sun converts about 600 million tonnes of hydrogen into helium, turning roughly 4 million tonnes of matter into pure energy.",
-      "Some exoplanets may have clouds of vaporised rock, and one â€” WASP-76b â€” is thought to rain molten iron on its night side.",
-      "Our Solar System orbits the centre of the Milky Way once every 225 to 250 million years â€” one 'galactic year'.",
-      "The first confirmed exoplanets were discovered in 1992 orbiting a pulsar, a spinning neutron star â€” the leftover core of a dead star."
+        var facts = [
+      "Neutron stars are so dense that a small spoonful of their material would weigh billions of tons on Earth.",
+      "A day on Venus is longer than a year on Venus because it spins very slowly.",
+      "Saturn's average density is lower than water's, which is why people say it could float in a giant bathtub.",
+      "Olympus Mons on Mars is the tallest known volcano in the Solar System.",
+      "Astronomers estimate there are more stars in the observable universe than grains of sand on Earth's beaches.",
+      "Jupiter's Great Red Spot is a giant storm that has been observed for centuries.",
+      "Mercury rotates slowly: one Mercury day lasts much longer than many people expect compared with its year.",
+      "Footprints on the Moon can last a very long time because there is no wind or rain to erase them.",
+      "Sunlight takes about 8 minutes and 20 seconds to travel from the Sun to Earth.",
+      "Some neutron stars called pulsars spin hundreds of times each second.",
+      "Voyager 1 is the farthest human-made object from Earth and is now in interstellar space.",
+      "At highway speed, a nonstop trip to the Moon would take months."
     ];
 
     var factButton = document.getElementById("fact-btn");

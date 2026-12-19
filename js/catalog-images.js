@@ -119,11 +119,34 @@
     return "../images/catalog/nebulae/" + file;
   }
 
+  var NEBULA_CREDITS = {
+    "ngc-6611.jpg": "NASA / GSFC",
+    "ngc-3372.jpg": "NASA / STScI (Webb)",
+    "ngc-6720.jpg": "NASA / GSFC",
+    "ngc-6523.jpg": "NASA / GSFC",
+    "ngc-6960.jpg": "NASA / GSFC",
+    "ngc-6302.jpg": "NASA / GSFC",
+    "ngc-7635.jpg": "NASA / GSFC",
+    "ngc-3132.jpg": "NASA / STScI",
+    "nebula-emission.jpg": "NASA / GSFC",
+    "nebula-planetary.jpg": "NASA / GSFC"
+  };
+
+  function planetPhotoCredit() {
+    return "NASA / JPL";
+  }
+
+  function nebulaPhotoCredit(row) {
+    return NEBULA_CREDITS[nebulaPhotoFile(row)] || "NASA / JPL";
+  }
+
   window.planetSlug = planetSlug;
   window.planetType = planetType;
   window.planetTypeLabels = PLANET_TYPE_LABELS;
   window.planetPhotoFile = planetPhotoFile;
   window.planetPhoto = planetPhoto;
+  window.planetPhotoCredit = planetPhotoCredit;
   window.nebulaPhotoFile = nebulaPhotoFile;
   window.nebulaPhoto = nebulaPhoto;
+  window.nebulaPhotoCredit = nebulaPhotoCredit;
 })();

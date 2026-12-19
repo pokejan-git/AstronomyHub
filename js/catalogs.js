@@ -9,7 +9,7 @@
     return node;
   }
 
-  function objectCell(href, label, imageSrc) {
+  function objectCell(href, label, imageSrc, credit) {
     var a = document.createElement("a");
     a.className = "catalog-object-link";
     a.href = href;
@@ -20,7 +20,12 @@
     img.loading = "lazy";
     img.decoding = "async";
     a.appendChild(img);
-    a.appendChild(el("span", "catalog-object-name", label));
+    var text = el("span", "catalog-object-text");
+    text.appendChild(el("span", "catalog-object-name", label));
+    if (credit) {
+      text.appendChild(el("span", "catalog-object-credit", "Image: " + credit));
+    }
+    a.appendChild(text);
     return a;
   }
 
@@ -438,7 +443,7 @@
           key: "n", label: "Planet", sort: "n",
           render: function (row) {
             if (!window.planetSlug || !window.planetPhoto) { return row.n; }
-            return objectCell("exoplanets/" + window.planetSlug(row.n) + ".html", row.n, window.planetPhoto(row));
+            return objectCell("exoplanets/" + window.planetSlug(row.n) + ".html", row.n, window.planetPhoto(row), window.planetPhotoCredit ? window.planetPhotoCredit(row) : "NASA / JPL");
           }
         },
         { key: "h", label: "Host star", sort: "h" },

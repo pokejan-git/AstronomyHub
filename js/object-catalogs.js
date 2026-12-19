@@ -35,7 +35,7 @@
     return a;
   }
 
-  function objectCell(href, label, imageSrc) {
+  function objectCell(href, label, imageSrc, credit) {
     var a = document.createElement("a");
     a.className = "catalog-object-link";
     a.href = href;
@@ -46,7 +46,12 @@
     img.loading = "lazy";
     img.decoding = "async";
     a.appendChild(img);
-    a.appendChild(el("span", "catalog-object-name", label));
+    var text = el("span", "catalog-object-text");
+    text.appendChild(el("span", "catalog-object-name", label));
+    if (credit) {
+      text.appendChild(el("span", "catalog-object-credit", "Image: " + credit));
+    }
+    a.appendChild(text);
     return a;
   }
 
@@ -381,7 +386,7 @@
         { id: "source", label: "Catalogue", options: [{ value: "all", label: "All catalogues" }].concat(sources.map(function (value) { return { value: value, label: value }; })), match: function (row, value) { return row.src === value; } }
       ],
       columns: [
-        { key: "n", label: "Nebula", render: function (row) { if (!window.nebulaPhoto) { return link("nebulae/" + row.s + ".html", row.n); } return objectCell("nebulae/" + row.s + ".html", row.n, window.nebulaPhoto(row)); } },
+        { key: "n", label: "Nebula", render: function (row) { if (!window.nebulaPhoto) { return link("nebulae/" + row.s + ".html", row.n); } return objectCell("nebulae/" + row.s + ".html", row.n, window.nebulaPhoto(row), window.nebulaPhotoCredit ? window.nebulaPhotoCredit(row) : "NASA / JPL"); } },
         { key: "tl", label: "Type" },
         { key: "c", label: "Constellation", render: function (row) { return constellation(row.c); } },
         { key: "size", label: "Size", align: "num", sort: "size", render: function (row) { return fmtSize(row); } },

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What If... | AstronomyHub</title>
+  <meta name="description" content="Explore fun and science-based what-if space scenarios, from falling into a black hole to the Sun disappearing.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='%23ffb347'/><ellipse cx='50' cy='50' rx='48' ry='14' fill='none' stroke='%235ad1ff' stroke-width='6' transform='rotate(-18 50 50)'/></svg>">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Astronomy<span>Hub</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="solar-system.html">Solar System</a>
+        <a href="galaxies.html">Deep Space</a>
+        <a href="space-missions.html">Exploration</a>
+        <a href="about.html">About Us</a>
+        <a href="terms.html">Terms</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="copyright.html">Copyright</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <span class="page-orb orb-stars" aria-hidden="true"></span>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span aria-hidden="true">/</span><span>What If...</span>
+        </nav>
+        <h1>What If...</h1>
+        <p class="lead">Big space questions make science easier to feel. These scenarios are imaginary, but the explanations are based on real physics and astronomy.</p>
+      </div>
+    </section>
+
+    <div class="container content">
+      <article class="article">
+        <h2>How to Read These Scenarios</h2>
+        <p>Each question below starts with an impossible or unlikely event. The goal is not to predict the future, but to understand how gravity, light, atmospheres, and orbits really work. Where a scenario could never happen in real life, we treat it as a thought experiment.</p>
+
+        <h2>What if you fell into a black hole?</h2>
+        <p>Your experience would depend on the black hole's size. Near a small black hole, gravity would pull much harder on your feet than on your head, stretching you into a thin stream in a process nicknamed spaghettification. Near a supermassive black hole, the change in gravity across your body would be gentler at the boundary, so you might cross the event horizon before noticing anything unusual.</p>
+        <p>To a distant observer, you would appear to slow down and fade as light from you became more redshifted. From your own point of view, you would keep going inward. After crossing the event horizon, every possible path would lead deeper inside, and no signal could return to the outside universe.</p>
+
+        <h2>What if the Sun suddenly disappeared?</h2>
+        <p>Earth would not fly off instantly, and we would not go dark instantly either. Light and gravity both travel at the speed of light, so for about 8 minutes and 20 seconds everything would seem normal. After that, the sky would go dark and Earth would stop orbiting the Sun, continuing in a straight line through space.</p>
+        <p>The planet would cool quickly at the surface. Within weeks, temperatures would plunge far below freezing, photosynthesis would stop, and the oceans would begin freezing from the top down. Deep oceans and underground environments could stay liquid for much longer because of Earth's internal heat, but life on the surface would become extremely difficult.</p>
+
+        <h2>What if the Moon disappeared?</h2>
+        <p>Nights would become darker, and ocean tides would become much smaller because the Sun would be the main tidal force left. The biggest long-term effect would be on Earth's stability. The Moon helps steady Earth's axial tilt, so without it our tilt could wander more over long periods, causing more extreme climate swings.</p>
+        <p>Earth would still have seasons, but they might become less predictable over millions of years. Eclipses as we know them would also end.</p>
+
+        <h2>What if Earth stopped spinning?</h2>
+        <p>If Earth stopped suddenly, the atmosphere, oceans, and anything not firmly attached would keep moving at Earth's original rotation speed. That would be catastrophic. A slower, gradual stop is a safer thought experiment: one day-night cycle would eventually last a whole year, creating extreme hot and cold sides.</p>
+        <p>Earth's spin also helps shape ocean circulation and the planet's equatorial bulge. Over time, water would migrate toward the poles, changing coastlines and climates dramatically.</p>
+
+        <h2>What if the Sun became a black hole?</h2>
+        <p>If the Sun kept the same mass but somehow became a black hole, Earth's orbit would not change. We would keep orbiting the same way because gravity depends on mass and distance, not on whether the object is shining.</p>
+        <p>The real disaster would be the loss of sunlight. Earth would become dark and frozen, just as in the disappearing-Sun scenario. This also cannot happen naturally: our Sun is not massive enough to collapse into a black hole.</p>
+
+        <h2>What if you shouted in space?</h2>
+        <p>Sound needs a material like air, water, or metal to travel through. In the near-vacuum of space, there are too few particles to carry sound waves from your mouth to someone else's ear. Your shout would not be heard.</p>
+        <p>If you were inside a spacecraft or helmet, the air around you could carry the sound normally. Astronauts can also communicate by radio, which uses electromagnetic waves, not sound waves.</p>
+
+        <h2>What if an asteroid the size of a city hit Earth?</h2>
+        <p>The outcome would depend on its size, speed, angle, and where it hit. A large impact on land could blast out a crater, trigger earthquakes, start fires, and throw dust and debris high into the atmosphere. An ocean impact could create massive waves and inject water vapor and aerosols into the air.</p>
+        <p>The global danger would come from material blocking sunlight, which could cool the planet and disrupt food chains. This is why astronomers track near-Earth objects and study ways to deflect dangerous ones long before impact.</p>
+
+        <h2>What if Earth's gravity became twice as strong?</h2>
+        <p>Everything would weigh twice as much. Walking would feel exhausting, buildings and bridges would be under greater stress, and many structures might fail. Mountains would erode differently, and animals with heavy bodies would struggle the most.</p>
+        <p>The atmosphere would be pulled closer to the surface, increasing air pressure. Over time, Earth's shape, oceans, and even the way life evolved would be very different.</p>
+
+        <h2>What if Earth had rings like Saturn?</h2>
+        <p>Rocky rings close to Earth could be spectacular, but they would also change life. Ring shadows could cool parts of the planet, affecting seasons, weather, and daylight patterns. The view would depend on where you lived: near the equator the rings might look like a thin line, while farther north or south they would arch across the sky.</p>
+        <p>Rings would not be permanent. Over time, particles would drift, collide, and fall, and the material could interfere with satellites.</p>
+
+        <h2>What if we found proof of alien life?</h2>
+        <p>The impact would depend on what we found. Microbial life on Mars or an ocean moon would be a huge scientific discovery, showing that life can begin more than once. It would reshape biology, but it would not mean intelligent visitors.</p>
+        <p>A confirmed signal from an intelligent civilization would raise different questions: how to verify it, how to respond, and what it means for humanity. In either case, scientists would focus on careful evidence before making big claims.</p>
+
+        <h2>What if you could travel at 10% the speed of light?</h2>
+        <p>At 10% of light speed, a trip to the nearest star system, Alpha Centauri, would take a bit over 40 years of travel time, plus the time needed to speed up and slow down. That is far faster than any spacecraft today, but still a generational journey.</p>
+        <p>The hard parts would be energy, shielding, and braking. Even tiny dust grains would be dangerous at that speed, and communication would still be limited by light speed, so messages would take years to arrive.</p>
+
+        <h2>What if Jupiter were much closer to Earth?</h2>
+        <p>Jupiter's strong gravity would disturb the inner solar system. Depending on its orbit, it could change Earth's path, alter seasons, or make our orbit unstable over long periods. It might also scatter asteroids and comets, increasing impact risks.</p>
+        <p>Jupiter helps protect Earth in some ways today by influencing small bodies, but its "shield" role is not simple. Moving a giant planet closer would likely create more danger than safety.</p>
+
+        <p class="note">These scenarios are simplified for learning. Real outcomes would depend on many details, but the core ideas come from established physics.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Astronomy<span>Hub</span></span>
+        </a>
+        <p>A simple, offline-friendly guide to astronomy, from nearby planets to the farthest reaches we can observe.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Our Neighborhood</h4>
+        <a href="solar-system.html">The Solar System</a>
+        <a href="sun.html">The Sun</a>
+        <a href="planets.html">Planets</a>
+        <a href="dwarf-planets.html">Dwarf Planets</a>
+        <a href="moons.html">Moons</a>
+        <a href="asteroids-comets.html">Asteroids &amp; Comets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Deep Space</h4>
+        <a href="stars.html">Stars</a>
+        <a href="neutron-stars.html">Neutron Stars</a>
+        <a href="black-holes.html">Black Holes</a>
+        <a href="galaxies.html">Galaxies</a>
+        <a href="quasars.html">Quasars</a>
+        <a href="nebulae.html">Nebulae</a>
+        <a href="gravitational-waves.html">Gravitational Waves</a>
+        <a href="dark-matter.html">Dark Matter</a>
+        <a href="cosmology.html">Cosmology</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="constellations.html">Constellations</a>
+        <a href="exoplanets.html">Exoplanets</a>
+        <a href="astrobiology.html">Life Beyond Earth</a>
+        <a href="what-if.html">What If...</a>
+        <a href="astronomy-history.html">History of Astronomy</a>
+        <a href="space-missions.html">Space Missions</a>
+        <a href="space-telescopes.html">Space Telescopes</a>
+      </div>
+      <div class="footer-col">
+        <h4>Frontier Theory</h4>
+        <a href="warp-drive.html">Warp Drive</a>
+        <a href="wormholes.html">Wormholes</a>
+        <a href="time-travel.html">Time Travel</a>
+        <a href="multiverse.html">Multiverse</a>
+        <a href="quantum-gravity.html">Quantum Gravity</a>
+        <a href="dyson-spheres.html">Dyson Spheres</a>
+        <a href="simulation-hypothesis.html">Simulation</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>? 2026 AstronomyHub. Made for curious minds.</p>
+      <p>Topic summaries are based on publicly available information from NASA, ESA, and the IAU.</p>
+    </div>
+    <div class="container footer-legal">
+      <p class="footer-legal-title">? 2026 AstronomyHub. All rights reserved.</p>
+      <p>AstronomyHub is an independent learning project built to make space science easier to understand.</p>
+      <p>Our topic summaries are written in our own words using publicly available information from trusted sources such as NASA, ESA, and the International Astronomical Union (IAU). This site is meant for educational use.</p>
+      <p><strong>Independent project:</strong> AstronomyHub is not affiliated with, endorsed by, or officially connected to NASA, ESA, the IAU, or any other organization.</p>
+      <p><strong>Copyright and credits:</strong> Original text, layout, and site graphics belong to AstronomyHub unless noted otherwise. Third-party images and media belong to their respective owners and are credited where shown.</p>
+      <p><strong>Accuracy note:</strong> Space science changes quickly. We do our best to keep pages clear and up to date, but some details may change as new research is published.</p>
+      <p>For corrections, credit questions, or copyright concerns, please contact us through the site's contact page.</p>
+    </div>
+  </footer>
+
+  <script src="../js/astro-ai-kb.js"></script>
+  <script src="../js/astro-ai.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -67,7 +67,12 @@
       link.className = "mission-card-link";
       link.textContent = "Open mission file ↗";
 
+      var credit = document.createElement("span");
+      credit.className = "mission-card-credit";
+      credit.textContent = "Image: NASA";
+
       card.appendChild(photo);
+      card.appendChild(credit);
       card.appendChild(top);
       card.appendChild(title);
       card.appendChild(summary);
