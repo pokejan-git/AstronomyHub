@@ -1,0 +1,308 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tidal Locking Simulator | AstronomyHub</title>
+  <meta name="description" content="Interactive tidal locking simulator: see how the Moon keeps the same face toward Earth, explore rotation vs orbital period, and compare real planet-moon systems.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='%23ffb347'/><ellipse cx='50' cy='50' rx='48' ry='14' fill='none' stroke='%235ad1ff' stroke-width='6' transform='rotate(-18 50 50)'/></svg>">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="tl-page">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Astronomy<span>Hub</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="solar-system.html">Solar System</a>
+        <a href="galaxies.html">Deep Space</a>
+        <a href="space-missions.html">Exploration</a>
+        <a href="about.html">About Us</a>
+        <a href="terms.html">Terms</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="copyright.html">Copyright</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero tl-hero">
+      <span class="page-orb orb-moons" aria-hidden="true"></span>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span aria-hidden="true">/</span><span>Tidal Locking Simulator</span>
+        </nav>
+        <p class="eyebrow">Interactive orbital mechanics lab</p>
+        <h1>Tidal Locking Simulator</h1>
+        <p class="lead">See why the Moon always shows the same face to Earth. Adjust rotation and orbital periods, compare real systems, and watch tidal locking evolve in real time.</p>
+      </div>
+    </section>
+
+    <div class="container content tl-layout">
+      <section class="tl-sim" aria-label="Tidal locking simulator">
+        <div class="tl-stage-wrap">
+          <div class="tl-stage-top">
+            <div>
+              <span class="tl-badge" id="tl-mode-badge">Tidally locked</span>
+              <h2 class="tl-stage-title" id="tl-system-title">Earth &amp; Moon</h2>
+            </div>
+            <div class="tl-stage-actions">
+              <div class="tl-view-toggle" role="group" aria-label="View mode">
+                <button class="tl-btn tl-btn-ghost tl-view-btn is-active" id="tl-view-space" type="button" aria-pressed="true">Space view</button>
+                <button class="tl-btn tl-btn-ghost tl-view-btn" id="tl-view-earth" type="button" aria-pressed="false">Earth view</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="tl-canvas-frame">
+            <canvas id="tl-canvas" width="1200" height="760" aria-label="Tidal locking simulation showing a moon orbiting a planet" role="img"></canvas>
+            <div class="tl-canvas-overlay">
+              <div class="tl-overlay-left">
+                <div class="tl-overlay-pill"><span class="tl-dot"></span><span id="tl-overlay-status">Synchronous rotation</span></div>
+              </div>
+              <div class="tl-overlay-right" id="tl-overlay-time">Orbit 0.00</div>
+            </div>
+          </div>
+
+          <div class="tl-legend" aria-label="Legend">
+            <span class="tl-legend-item"><span class="tl-swatch tl-swatch-near"></span>Near side marker (faces planet)</span>
+            <span class="tl-legend-item"><span class="tl-swatch tl-swatch-far"></span>Far side</span>
+            <span class="tl-legend-item"><span class="tl-swatch tl-swatch-bulge"></span>Tidal bulge / gravity</span>
+          </div>
+
+          <p class="tl-stage-desc" id="tl-stage-desc">
+            The Moon's rotation period equals its orbital period (about 27.3 days). Because it turns once for every orbit, the same hemisphere always faces Earth. The red marker stays pointed toward Earth.
+          </p>
+        </div>
+
+        <div class="tl-dashboard">
+          <div class="tl-panel">
+            <div class="tl-panel-head">
+              <h3>Simulation Controls</h3>
+              <p class="tl-panel-sub">Change periods and watch the Moon's orientation.</p>
+            </div>
+
+            <div class="tl-control">
+              <label class="tl-label" for="tl-system">Planet-moon system</label>
+              <select id="tl-system" class="tl-select">
+                <option value="earth-moon" selected>Earth &amp; Moon</option>
+                <option value="pluto-charon">Pluto &amp; Charon</option>
+                <option value="jupiter-europa">Jupiter &amp; Europa</option>
+              </select>
+            </div>
+
+            <div class="tl-control">
+              <span class="tl-label">Experiment mode</span>
+              <div class="tl-mode-group" role="group" aria-label="Experiment mode">
+                <button class="tl-mode-btn is-active" type="button" data-mode="locked" aria-pressed="true">Tidally locked</button>
+                <button class="tl-mode-btn" type="button" data-mode="faster" aria-pressed="false">Faster rotation</button>
+                <button class="tl-mode-btn" type="button" data-mode="slower" aria-pressed="false">Slower rotation</button>
+              </div>
+            </div>
+
+            <div class="tl-control">
+              <label class="tl-label" for="tl-rot-period">Rotation period <span class="tl-label-val" id="tl-rot-period-val">27.3 days</span></label>
+              <input id="tl-rot-period" class="tl-range" type="range" min="5" max="60" value="27.3" step="0.1">
+              <div class="tl-range-ticks"><span>Faster spin</span><span>Slower spin</span></div>
+            </div>
+
+            <div class="tl-control">
+              <label class="tl-label" for="tl-orb-period">Orbital period <span class="tl-label-val" id="tl-orb-period-val">27.3 days</span></label>
+              <input id="tl-orb-period" class="tl-range" type="range" min="5" max="60" value="27.3" step="0.1">
+              <div class="tl-range-ticks"><span>Faster orbit</span><span>Slower orbit</span></div>
+            </div>
+
+            <div class="tl-control">
+              <label class="tl-label" for="tl-orb-speed">Orbital speed (visual) <span class="tl-label-val" id="tl-orb-speed-val">1.0x</span></label>
+              <input id="tl-orb-speed" class="tl-range" type="range" min="0.2" max="3" value="1" step="0.1">
+              <div class="tl-range-ticks"><span>Slow</span><span>Fast</span></div>
+            </div>
+
+            <div class="tl-control">
+              <label class="tl-label" for="tl-anim-speed">Animation speed <span class="tl-label-val" id="tl-anim-speed-val">1.0x</span></label>
+              <select id="tl-anim-speed" class="tl-select">
+                <option value="0.25">0.25x (very slow)</option>
+                <option value="0.5">0.5x (slow)</option>
+                <option value="1" selected>1x (normal)</option>
+                <option value="2">2x (fast)</option>
+                <option value="4">4x (very fast)</option>
+              </select>
+            </div>
+
+            <div class="tl-control tl-control-row">
+              <label class="tl-check"><input type="checkbox" id="tl-auto-lock"> <span>Automatic tidal locking</span></label>
+              <label class="tl-check"><input type="checkbox" id="tl-libration" checked> <span>Show libration</span></label>
+            </div>
+
+            <div class="tl-buttons">
+              <button class="tl-btn tl-btn-primary" id="tl-pause" type="button">Pause</button>
+              <button class="tl-btn tl-btn-accent" id="tl-lock-now" type="button">Lock Now</button>
+              <button class="tl-btn tl-btn-ghost" id="tl-reset" type="button">Reset</button>
+            </div>
+            <p class="tl-hint" id="tl-hint">Tip: Set rotation equal to orbit for tidal locking. Try "Faster rotation" to see the far side peek around.</p>
+          </div>
+
+          <div class="tl-panel tl-panel-stats">
+            <div class="tl-panel-head">
+              <h3>Live Data</h3>
+              <p class="tl-panel-sub">Values update as the simulation runs.</p>
+            </div>
+            <div class="tl-stats">
+              <div class="tl-stat"><span class="tl-stat-label">System</span><span class="tl-stat-value" id="stat-system">Earth &amp; Moon</span></div>
+              <div class="tl-stat"><span class="tl-stat-label">Rotation period</span><span class="tl-stat-value" id="stat-rot">27.3 days</span></div>
+              <div class="tl-stat"><span class="tl-stat-label">Orbital period</span><span class="tl-stat-value" id="stat-orb">27.3 days</span></div>
+              <div class="tl-stat"><span class="tl-stat-label">Rotation speed</span><span class="tl-stat-value" id="stat-rot-speed">13.18 &deg;/day</span></div>
+              <div class="tl-stat"><span class="tl-stat-label">Orbital speed</span><span class="tl-stat-value" id="stat-orb-speed">13.18 &deg;/day</span></div>
+              <div class="tl-stat"><span class="tl-stat-label">Orbital distance</span><span class="tl-stat-value" id="stat-dist">384,400 km</span></div>
+              <div class="tl-stat tl-stat-wide"><span class="tl-stat-label">Tidal locking status</span><span class="tl-stat-value" id="stat-lock">Locked (synchronous)</span></div>
+              <div class="tl-stat tl-stat-wide"><span class="tl-stat-label">Face toward planet</span><span class="tl-stat-value" id="stat-face">Same hemisphere (near side)</span></div>
+            </div>
+
+            <div class="tl-timeline-block">
+              <div class="tl-timeline-head">
+                <span class="tl-label">Tidal locking evolution</span>
+                <span class="tl-label-val" id="tl-lock-progress-val">100%</span>
+              </div>
+              <div class="tl-progress-bar" aria-label="Tidal locking progress">
+                <div class="tl-progress-fill" id="tl-lock-progress" style="width:100%"></div>
+              </div>
+              <p class="tl-timeline-note" id="tl-timeline-note">Synchronous state reached: rotation and orbit are matched.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tl-compare" aria-label="Near side and far side comparison">
+        <div class="tl-panel tl-panel-compare">
+          <div class="tl-panel-head">
+            <h3>Near Side vs Far Side</h3>
+            <p class="tl-panel-sub">The moon keeps one hemisphere pointed at its planet when tidally locked.</p>
+          </div>
+          <div class="tl-compare-grid">
+            <div class="tl-compare-card">
+              <div class="tl-compare-canvas-wrap">
+                <canvas id="tl-near-canvas" width="320" height="320" aria-label="Near side of the moon"></canvas>
+              </div>
+              <h4>Near side</h4>
+              <p id="tl-near-text">Faces Earth all the time when locked. This is the side we see from Earth.</p>
+            </div>
+            <div class="tl-compare-card">
+              <div class="tl-compare-canvas-wrap">
+                <canvas id="tl-far-canvas" width="320" height="320" aria-label="Far side of the moon"></canvas>
+              </div>
+              <h4>Far side</h4>
+              <p id="tl-far-text">Faces away from Earth. It gets sunlight too, but it never points toward Earth when locked.</p>
+            </div>
+            <div class="tl-compare-card tl-compare-card-wide">
+              <h4>What you are seeing</h4>
+              <ul class="tl-facts" id="tl-facts">
+                <li><strong>Tidal locking</strong> happens when gravity stretches a body into tidal bulges and tidal torque slows or speeds rotation until it matches the orbit.</li>
+                <li><strong>Synchronous rotation</strong> means rotation period = orbital period.</li>
+                <li>The Moon still rotates &mdash; it just rotates once per orbit.</li>
+                <li>Libration lets us glimpse a little beyond the edge (about 59% of the Moon's surface over time).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tl-edu" aria-label="Tidal locking education">
+        <div class="tl-edu-grid">
+          <article class="article tl-card">
+            <h2>What is tidal locking</h2>
+            <p><strong>Tidal locking</strong> is when an object's rotation period becomes equal to its orbital period around a partner. Gravity raises tidal bulges; if the body spins at a different rate, those bulges are misaligned and gravity creates a torque that gradually changes the spin. Over long times, the rotation can synchronize with the orbit.</p>
+          </article>
+          <article class="article tl-card">
+            <h2>Why the same face</h2>
+            <p>In synchronous rotation, the Moon turns once on its axis in the same time it completes one orbit around Earth. The combination means the near-side marker keeps pointing inward. The Moon is not motionless &mdash; it is rotating and orbiting at matched rates.</p>
+          </article>
+          <article class="article tl-card">
+            <h2>Real examples</h2>
+            <p>Earth's Moon is tidally locked to Earth. Pluto and Charon are <em>mutually</em> tidally locked: each always shows the same face to the other. Many large moons of Jupiter and Saturn, including Europa, are also tidally locked to their planets.</p>
+          </article>
+          <article class="article tl-card">
+            <h2>Key facts</h2>
+            <ul class="tl-facts">
+              <li>Tidal locking depends on mass, distance, shape, and time.</li>
+              <li>A tidally locked world can still have day/night &mdash; the day equals its orbital period.</li>
+              <li>"Dark side of the Moon" is misleading; the far side receives sunlight.</li>
+              <li>Mercury is in a 3:2 spin-orbit resonance, not 1:1 tidal locking.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="tl-disclaimer"><strong>Scientific disclaimer:</strong> This is an educational visualization. Orbital distances, body sizes, tidal bulge sizes, and evolution timescales are simplified and not to scale. Real tidal evolution takes millions to billions of years.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Astronomy<span>Hub</span></span>
+        </a>
+        <p>A simple, offline-friendly guide to astronomy, from nearby planets to the farthest reaches we can observe.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Our Neighborhood</h4>
+        <a href="solar-system.html">The Solar System</a>
+        <a href="sun.html">The Sun</a>
+        <a href="planets.html">Planets</a>
+        <a href="dwarf-planets.html">Dwarf Planets</a>
+        <a href="moons.html">Moons</a>
+        <a href="asteroids-comets.html">Asteroids &amp; Comets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Deep Space</h4>
+        <a href="stars.html">Stars</a>
+        <a href="neutron-stars.html">Neutron Stars</a>
+        <a href="black-holes.html">Black Holes</a>
+        <a href="galaxies.html">Galaxies</a>
+        <a href="quasars.html">Quasars</a>
+        <a href="nebulae.html">Nebulae</a>
+        <a href="gravitational-waves.html">Gravitational Waves</a>
+        <a href="dark-matter.html">Dark Matter</a>
+        <a href="cosmology.html">Cosmology</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="constellations.html">Constellations</a>
+        <a href="exoplanets.html">Exoplanets</a>
+        <a href="astrobiology.html">Life Beyond Earth</a>
+        <a href="what-if.html">What If...</a>
+        <a href="supernova-simulator.html">Supernova Simulator</a>
+        <a href="tidal-locking.html">Tidal Locking Simulator</a>
+        <a href="astronomy-history.html">History of Astronomy</a>
+        <a href="space-missions.html">Space Missions</a>
+        <a href="space-telescopes.html">Space Telescopes</a>
+      </div>
+      <div class="footer-col">
+        <h4>Frontier Theory</h4>
+        <a href="warp-drive.html">Warp Drive</a>
+        <a href="wormholes.html">Wormholes</a>
+        <a href="time-travel.html">Time Travel</a>
+        <a href="multiverse.html">Multiverse</a>
+        <a href="dyson-spheres.html">Dyson Spheres</a>
+        <a href="simulation-hypothesis.html">Simulation Hypothesis</a>
+        <a href="quantum-gravity.html">Quantum Gravity</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 AstronomyHub. For learning and curiosity.</p>
+      <p>Made with HTML, CSS, and a love for the cosmos.</p>
+    </div>
+  </footer>
+
+  <script src="../js/astro-ai-kb.js"></script>
+  <script src="../js/astro-ai.js"></script>
+  <script src="../js/tidal-locking.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

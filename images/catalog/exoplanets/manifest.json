@@ -1,0 +1,258 @@
+{
+  "types": {
+    "hot-jupiter.jpg": {
+      "slug": "hot-jupiter",
+      "file": "images/catalog/exoplanets/hot-jupiter.jpg",
+      "title": "Hot Jupiter with hidden water (artist concept)",
+      "credit": "NASA / JPL · NASA/JPL-Caltech",
+      "nasa_id": "PIA20687",
+      "source": "https://images.nasa.gov/details/PIA20687",
+      "bytes": 41348
+    },
+    "gas-giant.jpg": {
+      "slug": "gas-giant",
+      "file": "images/catalog/exoplanets/gas-giant.jpg",
+      "title": "A view of crescent Jupiter from NASA’s Juno spacecraft",
+      "credit": "NASA / JPL · mage data: NASA/JPL-Caltech/SwRI/MSSS     Image processing by Kevin M. Gill © CC BY",
+      "nasa_id": "PIA25013",
+      "source": "https://images.nasa.gov/details/PIA25013",
+      "bytes": 25458
+    },
+    "neptune-like.jpg": {
+      "slug": "neptune-like",
+      "file": "images/catalog/exoplanets/neptune-like.jpg",
+      "title": "Crescents of Neptune and Triton from Voyager 2",
+      "credit": "NASA / JPL · NASA/JPL",
+      "nasa_id": "PIA02215",
+      "source": "https://images.nasa.gov/details/PIA02215",
+      "bytes": 26520
+    },
+    "super-earth.jpg": {
+      "slug": "super-earth",
+      "file": "images/catalog/exoplanets/super-earth.jpg",
+      "title": "Toxic wasteland or lush paradise? (artist concept)",
+      "credit": "NASA / JPL · NASA/JPL-Caltech/Ames",
+      "nasa_id": "PIA17250",
+      "source": "https://images.nasa.gov/details/PIA17250",
+      "bytes": 180227
+    },
+    "rocky.jpg": {
+      "slug": "rocky",
+      "file": "images/catalog/exoplanets/rocky.jpg",
+      "title": "Rare glimpse of the surface of a rocky world (illustration)",
+      "credit": "NASA / JPL · NASA/JPL-Caltech/R. Hurt (IPAC)",
+      "nasa_id": "PIA23130",
+      "source": "https://images.nasa.gov/details/PIA23130",
+      "bytes": 74854
+    },
+    "ocean-world.jpg": {
+      "slug": "ocean-world",
+      "file": "images/catalog/exoplanets/ocean-world.jpg",
+      "title": "Kepler-62e, a water-world artist concept",
+      "credit": "NASA / JPL · NASA/Ames/JPL-Caltech",
+      "nasa_id": "PIA17004",
+      "source": "https://images.nasa.gov/details/PIA17004",
+      "bytes": 170026
+    },
+    "lava-world.jpg": {
+      "slug": "lava-world",
+      "file": "images/catalog/exoplanets/lava-world.jpg",
+      "title": "Hot-lava world illustration",
+      "credit": "NASA / JPL · NASA/JPL-Caltech",
+      "nasa_id": "PIA20068",
+      "source": "https://images.nasa.gov/details/PIA20068",
+      "bytes": 69551
+    },
+    "unknown-size.jpg": {
+      "slug": "unknown-size",
+      "file": "images/catalog/exoplanets/unknown-size.jpg",
+      "title": "Exoplanet XO-3b illustration",
+      "credit": "NASA / JPL · NASA/JPL-Caltech",
+      "nasa_id": "PIA24580",
+      "source": "https://images.nasa.gov/details/PIA24580",
+      "bytes": 72713
+    },
+    "trappist-1.jpg": {
+      "host": "TRAPPIST-1",
+      "file": "images/catalog/exoplanets/trappist-1.jpg",
+      "title": "TRAPPIST-1 planet lineup",
+      "credit": "NASA / JPL · NASA/JPL-Caltech",
+      "nasa_id": "PIA21422",
+      "source": "https://images.nasa.gov/details/PIA21422",
+      "bytes": 32848
+    },
+    "proxima-cen.jpg": {
+      "host": "Proxima Cen",
+      "file": "images/catalog/exoplanets/proxima-cen.jpg",
+      "title": "Flaring red dwarf star (illustration)",
+      "credit": "NASA / JPL · NASA/ESA/STScI/G. Bacon",
+      "nasa_id": "PIA21473",
+      "source": "https://images.nasa.gov/details/PIA21473",
+      "bytes": 83124
+    },
+    "kepler-16b.jpg": {
+      "host": "Kepler-16",
+      "file": "images/catalog/exoplanets/kepler-16b.jpg",
+      "title": "Where the Sun sets twice (Kepler-16b artist concept)",
+      "credit": "NASA / JPL · NASA/JPL-Caltech",
+      "nasa_id": "PIA14724",
+      "source": "https://images.nasa.gov/details/PIA14724",
+      "bytes": 99853
+    },
+    "kepler-452b.jpg": {
+      "host": "Kepler-452",
+      "file": "images/catalog/exoplanets/kepler-452b.jpg",
+      "title": "Earth’s bigger, older cousin (Kepler-452b artist concept)",
+      "credit": "NASA / JPL · NASA/Ames/JPL-Caltech",
+      "nasa_id": "PIA19825",
+      "source": "https://images.nasa.gov/details/PIA19825",
+      "bytes": 61053
+    },
+    "kepler-186f.jpg": {
+      "host": "Kepler-186",
+      "file": "images/catalog/exoplanets/kepler-186f.jpg",
+      "title": "Kepler-186f, the first Earth-size planet in the habitable zone (artist concept)",
+      "credit": "NASA / JPL · NASA/Ames/SETI Institute/JPL-Caltech",
+      "nasa_id": "PIA17999",
+      "source": "https://images.nasa.gov/details/PIA17999",
+      "bytes": 67970
+    },
+    "55-cancri-e.jpg": {
+      "host": "55 Cnc",
+      "file": "images/catalog/exoplanets/55-cancri-e.jpg",
+      "title": "55 Cancri e with atmosphere (artist concept)",
+      "credit": "NASA / JPL · NASA/JPL-Caltech",
+      "nasa_id": "PIA22069",
+      "source": "https://images.nasa.gov/details/PIA22069",
+      "bytes": 46118
+    },
+    "kelt-9b.jpg": {
+      "host": "KELT-9",
+      "file": "images/catalog/exoplanets/kelt-9b.jpg",
+      "title": "Hottest hot Jupiter (artist concept)",
+      "credit": "NASA / JPL · NASA/JPL-Caltech",
+      "nasa_id": "PIA21472",
+      "source": "https://images.nasa.gov/details/PIA21472",
+      "bytes": 70626
+    },
+    "kepler-22b.jpg": {
+      "host": "Kepler-22",
+      "file": "images/catalog/exoplanets/kepler-22b.jpg",
+      "title": "Kepler-22b, comfortably circling within the habitable zone",
+      "credit": "NASA / JPL · NASA/JPL-Caltech/Ames",
+      "nasa_id": "PIA14882",
+      "source": "https://images.nasa.gov/details/PIA14882",
+      "bytes": 95746
+    },
+    "toi-700.jpg": {
+      "host": "TOI-700",
+      "file": "images/catalog/exoplanets/toi-700.jpg",
+      "title": "TOI 700 artist’s illustration",
+      "credit": "NASA / JPL · NASA's Goddard Space Flight Center",
+      "nasa_id": "PIA23408",
+      "source": "https://images.nasa.gov/details/PIA23408",
+      "bytes": 78342
+    },
+    "hd-189733b.jpg": {
+      "host": "HD 189733",
+      "file": "images/catalog/exoplanets/hd-189733b.jpg",
+      "title": "Artist impression of a hot exoplanet",
+      "credit": "NASA / JPL · NASA/ESA",
+      "nasa_id": "PIA20056",
+      "source": "https://images.nasa.gov/details/PIA20056",
+      "bytes": 151710
+    },
+    "wasp-76b.jpg": {
+      "host": "WASP-76",
+      "file": "images/catalog/exoplanets/wasp-76b.jpg",
+      "title": "Clouds on hot Jupiters illustration",
+      "credit": "NASA / JPL · NASA/JPL-Caltech/University of Arizona",
+      "nasa_id": "PIA21074",
+      "source": "https://images.nasa.gov/details/PIA21074",
+      "bytes": 158551
+    },
+    "51-peg-b.jpg": {
+      "host": "51 Peg",
+      "file": "images/catalog/exoplanets/51-peg-b.jpg",
+      "title": "Hot Jupiter with hidden water (artist concept)",
+      "credit": "NASA / JPL · NASA/JPL-Caltech",
+      "nasa_id": "PIA20687",
+      "source": "https://images.nasa.gov/details/PIA20687",
+      "bytes": 41348
+    },
+    "k2-18b.jpg": {
+      "host": "K2-18",
+      "file": "images/catalog/exoplanets/k2-18b.jpg",
+      "title": "Kepler-62e, a water-world artist concept",
+      "credit": "NASA / JPL · NASA/Ames/JPL-Caltech",
+      "nasa_id": "PIA17004",
+      "source": "https://images.nasa.gov/details/PIA17004",
+      "bytes": 170026
+    },
+    "hd-209458b.jpg": {
+      "host": "HD 209458",
+      "file": "images/catalog/exoplanets/hd-209458b.jpg",
+      "title": "Exotic Atmospheres (artist concept)",
+      "credit": "NASA / JPL-Caltech (NASA Image and Video Library)",
+      "nasa_id": "PIA09200",
+      "source": "https://images.nasa.gov/details/PIA09200",
+      "bytes": 147081
+    },
+    "lhs-1140b.jpg": {
+      "host": "LHS 1140",
+      "file": "images/catalog/exoplanets/lhs-1140b.jpg",
+      "title": "Rare glimpse of the surface of a rocky world (illustration)",
+      "credit": "NASA / JPL · NASA/JPL-Caltech/R. Hurt (IPAC)",
+      "nasa_id": "PIA23130",
+      "source": "https://images.nasa.gov/details/PIA23130",
+      "bytes": 74854
+    },
+    "kepler-10b.jpg": {
+      "host": "Kepler-10",
+      "file": "images/catalog/exoplanets/kepler-10b.jpg",
+      "title": "Hot-lava world illustration",
+      "credit": "NASA / JPL · NASA/JPL-Caltech",
+      "nasa_id": "PIA20068",
+      "source": "https://images.nasa.gov/details/PIA20068",
+      "bytes": 69551
+    },
+    "gj-1214b.jpg": {
+      "host": "GJ 1214",
+      "file": "images/catalog/exoplanets/gj-1214b.jpg",
+      "title": "Exoplanet XO-3b illustration",
+      "credit": "NASA / JPL · NASA/JPL-Caltech",
+      "nasa_id": "PIA24580",
+      "source": "https://images.nasa.gov/details/PIA24580",
+      "bytes": 72713
+    },
+    "kepler-62e.jpg": {
+      "host": "Kepler-62",
+      "file": "images/catalog/exoplanets/kepler-62e.jpg",
+      "title": "Kepler-62e, a water-world artist concept",
+      "credit": "NASA / JPL · NASA/Ames/JPL-Caltech",
+      "nasa_id": "PIA17004",
+      "source": "https://images.nasa.gov/details/PIA17004",
+      "bytes": 170026
+    }
+  },
+  "stars": {
+    "TRAPPIST-1": "trappist-1.jpg",
+    "Proxima Cen": "proxima-cen.jpg",
+    "Kepler-16": "kepler-16b.jpg",
+    "Kepler-452": "kepler-452b.jpg",
+    "Kepler-186": "kepler-186f.jpg",
+    "55 Cnc": "55-cancri-e.jpg",
+    "KELT-9": "kelt-9b.jpg",
+    "Kepler-22": "kepler-22b.jpg",
+    "TOI-700": "toi-700.jpg",
+    "HD 189733": "hd-189733b.jpg",
+    "WASP-76": "wasp-76b.jpg",
+    "51 Peg": "51-peg-b.jpg",
+    "K2-18": "k2-18b.jpg",
+    "HD 209458": "hd-209458b.jpg",
+    "LHS 1140": "lhs-1140b.jpg",
+    "Kepler-10": "kepler-10b.jpg",
+    "GJ 1214": "gj-1214b.jpg",
+    "Kepler-62": "kepler-62e.jpg"
+  }
+}

@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quasars &amp; Active Galaxies · AstronomyHub</title>
+  <meta name="description" content="An original guide to quasars: active galaxy centers powered by supermassive black holes.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='%23ffb347'/><ellipse cx='50' cy='50' rx='48' ry='14' fill='none' stroke='%235ad1ff' stroke-width='6' transform='rotate(-18 50 50)'/></svg>">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Astronomy<span>Hub</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="solar-system.html">Solar System</a>
+        <a href="galaxies.html">Deep Space</a>
+        <a href="space-missions.html">Exploration</a>
+        <a href="about.html">About Us</a>
+        <a href="terms.html">Terms</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="copyright.html">Copyright</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <span class="page-orb orb-quasars" aria-hidden="true"></span>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span aria-hidden="true">/</span><span>Quasars</span>
+        </nav>
+        <h1>Quasars &amp; Active Galaxies</h1>
+        <p class="lead">Quasars are extremely bright galactic cores. Their energy comes from matter falling into supermassive black holes.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <figure class="page-figure reveal">
+        <img src="../images/quasars.jpg" alt="Quasar Drenched in Water Vapor Artist Concept" loading="eager" decoding="async">
+        <figcaption><span class="figure-title">Artist's concept of a quasar drenched in water vapor</span><span class="figure-credit">NASA / JPL</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="container content">
+      <section class="stat-grid reveal">
+        <div class="stat-card"><div class="value">500T Lâ˜‰</div><div class="label">Most luminous quasar known</div></div>
+        <div class="stat-card"><div class="value">1963</div><div class="label">First quasar ever identified</div></div>
+        <div class="stat-card"><div class="value">z = 8.13</div><div class="label">Farthest quasar (2026)</div></div>
+        <div class="stat-card"><div class="value">~1 Mâ˜‰/day</div><div class="label">Fastest-growing black hole</div></div>
+      </section>
+
+            <article class="article">
+        <h2>What is a quasar</h2>
+        <p>A quasar is an active galactic nucleus powered by a supermassive black hole feeding on surrounding gas and dust. As material spirals inward, it heats up and releases enormous amounts of energy, often outshining the rest of the galaxy.</p>
+        <h2>Why quasars look so bright</h2>
+        <p>Quasars can be seen across billions of light-years because their central regions are incredibly luminous. The light we observe today left many quasars when the universe was much younger, making them useful probes of cosmic history.</p>
+        <h2>What quasars teach us</h2>
+        <ul>
+          <li>How supermassive black holes grow.</li>
+          <li>How galaxies and black holes evolve together.</li>
+          <li>What the early universe was like.</li>
+        </ul>
+        <div class="note"><strong>Did you know</strong> The name "quasar" comes from "quasi-stellar object" because early quasars looked like stars in telescopes.</div>
+      </article>
+
+      <nav class="related reveal" aria-label="Related topics">
+        <h2>Continue exploring</h2>
+        <div class="chips">
+          <a class="chip" href="black-holes.html">Black Holes</a>
+          <a class="chip" href="galaxies.html">Galaxies</a>
+          <a class="chip" href="cosmology.html">Cosmology</a>
+          <a class="chip" href="space-telescopes.html">Space Telescopes</a>
+        </div>
+      </nav>
+    </div>
+    <section class="container catalog-section" id="quasar-catalogue" aria-labelledby="quasar-catalogue-title">
+      <div class="section-head">
+        <span class="section-kicker">Explore the data</span>
+        <h2 id="quasar-catalogue-title">Quasar catalogue</h2>
+        <p>Browse 600 quasars from SDSS Data Release 18, selected from the brightest spectroscopically confirmed QSOs. Search by designation or subclass, filter the list by redshift, and open an entry to see its spectrum, lookback time and comoving distance.</p>
+      </div>
+      <div class="catalog" id="quasar-catalog"></div>
+      <p class="catalog-note">Source: <a href="https://skyserver.sdss.org/dr18/" target="_blank" rel="noopener">Sloan Digital Sky Survey DR18</a>. The catalogue depends on SDSS spectroscopy, so bright quasars without SDSS spectra — 3C 273, for example — are absent. Lookback and comoving distances use the Planck 2018 cosmology, with H<sub>0</sub> = 67.4 km sâ»¹ Mpcâ»¹ and Î©<sub>m</sub> = 0.315.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Astronomy<span>Hub</span></span>
+        </a>
+        <p>A simple, offline-friendly guide to astronomy, from nearby planets to the farthest reaches we can observe.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Our Neighborhood</h4>
+        <a href="solar-system.html">The Solar System</a>
+        <a href="sun.html">The Sun</a>
+        <a href="planets.html">Planets</a>
+        <a href="dwarf-planets.html">Dwarf Planets</a>
+        <a href="moons.html">Moons</a>
+        <a href="asteroids-comets.html">Asteroids &amp; Comets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Deep Space</h4>
+        <a href="stars.html">Stars</a>
+        <a href="neutron-stars.html">Neutron Stars</a>
+        <a href="black-holes.html">Black Holes</a>
+        <a href="galaxies.html">Galaxies</a>
+        <a href="quasars.html">Quasars</a>
+        <a href="nebulae.html">Nebulae</a>
+        <a href="gravitational-waves.html">Gravitational Waves</a>
+        <a href="dark-matter.html">Dark Matter</a>
+        <a href="cosmology.html">Cosmology</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="constellations.html">Constellations</a>
+        <a href="exoplanets.html">Exoplanets</a>
+        <a href="astrobiology.html">Life Beyond Earth</a>
+        <a href="what-if.html">What If...</a>
+        <a href="supernova-simulator.html">Supernova Simulator</a>
+        <a href="tidal-locking.html">Tidal Locking Simulator</a>
+        <a href="astronomy-history.html">History of Astronomy</a>
+        <a href="space-missions.html">Space Missions</a>
+        <a href="space-telescopes.html">Space Telescopes</a>
+      </div>
+      <div class="footer-col">
+        <h4>Frontier Theory</h4>
+        <a href="warp-drive.html">Warp Drive</a>
+        <a href="wormholes.html">Wormholes</a>
+        <a href="time-travel.html">Time Travel</a>
+        <a href="multiverse.html">Multiverse</a>
+        <a href="quantum-gravity.html">Quantum Gravity</a>
+        <a href="dyson-spheres.html">Dyson Spheres</a>
+        <a href="simulation-hypothesis.html">Simulation</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 AstronomyHub. Made for curious minds.</p>
+      <p>Topic summaries are based on publicly available information from NASA, ESA, and the IAU.</p>
+    </div>
+  </footer>
+
+  <script src="../js/quasars-data.js"></script>
+  <script src="../js/object-catalogs.js"></script>
+  <script src="../js/astro-ai-kb.js"></script>
+  <script src="../js/astro-ai.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
+
