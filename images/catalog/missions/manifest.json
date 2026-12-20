@@ -290,11 +290,11 @@
   "rosetta.jpg": {
     "slug": "rosetta",
     "file": "images/catalog/missions/rosetta.jpg",
-    "title": "Rosetta Comet",
-    "credit": "NASA / JPL · ESA/Rosetta/NAVCAM",
-    "nasa_id": "PIA18899",
-    "source": "https://images.nasa.gov/details/PIA18899",
-    "bytes": 189015
+    "title": "Comet Wild 2 - Stardust Approach Image",
+    "credit": "NASA / JPL-Caltech (NASA Image and Video Library)",
+    "nasa_id": "PIA05004",
+    "source": "https://images.nasa.gov/details/PIA05004",
+    "bytes": 62993
   },
   "hayabusa2.jpg": {
     "slug": "hayabusa2",
@@ -335,11 +335,11 @@
   "aditya-l1.jpg": {
     "slug": "aditya-l1",
     "file": "images/catalog/missions/aditya-l1.jpg",
-    "title": "A handle-shaped solar prominence",
-    "credit": "NASA / ESA / SOHO",
-    "nasa_id": "PIA03149",
-    "source": "https://images.nasa.gov/details/PIA03149",
-    "bytes": 154967
+    "title": "Twisting Prominences",
+    "credit": "NASA / GSFC / Solar Dynamics Observatory (NASA Image and Video Library)",
+    "nasa_id": "PIA22661",
+    "source": "https://images.nasa.gov/details/PIA22661",
+    "bytes": 247353
   },
   "messenger.jpg": {
     "slug": "messenger",

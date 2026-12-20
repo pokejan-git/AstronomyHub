@@ -68,6 +68,7 @@
     var tableBody = document.getElementById('orrery-table-body');
     var stamp = document.getElementById('orrery-time');
     if (!canvas || !tableBody) return;
+    sizeCanvas();
     if (!lastTs) lastTs = ts;
     var dt = ts - lastTs;
     lastTs = ts;
@@ -154,6 +155,23 @@
     return speed + 'x';
   }
 
+  function sizeCanvas(){
+    var canvas = document.getElementById('orrery-canvas');
+    if (!canvas) return null;
+    var wrap = canvas.parentElement;
+    var cssW = Math.floor((wrap && wrap.clientWidth) ? wrap.clientWidth : 800);
+    cssW = Math.max(280, Math.min(cssW, 1100));
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var size = Math.round(cssW * dpr);
+    if (canvas.width !== size || canvas.height !== size) {
+      canvas.width = size;
+      canvas.height = size;
+      canvas.style.width = cssW + 'px';
+      canvas.style.height = cssW + 'px';
+    }
+    return canvas;
+  }
+
   function init(){
     if (!document.getElementById('orrery-canvas')) return;
     var speedSel = document.getElementById('orrery-speed');
@@ -172,6 +190,12 @@
     if (scaleSel) scaleSel.addEventListener('change', function(){ window._orreryScale = scaleSel.value; });
     if (playBtn) playBtn.addEventListener('click', function(){ running = !running; playBtn.textContent = running ? 'Pause' : 'Play'; });
     if (nowBtn) nowBtn.addEventListener('click', function(){ simMs = Date.now(); running = true; if (playBtn) playBtn.textContent='Pause'; if (speedSel) { speedSel.value='86400'; speed=86400; } });
+    sizeCanvas();
+    var resizeTimer = null;
+    window.addEventListener('resize', function(){
+      if (resizeTimer) clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(sizeCanvas, 120);
+    });
     requestAnimationFrame(render);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

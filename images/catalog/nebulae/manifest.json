@@ -2,11 +2,11 @@
   "ngc-1976.jpg": {
     "slug": "ngc-1976",
     "file": "images/catalog/nebulae/ngc-1976.jpg",
-    "title": "Orion Nebula in infrared",
-    "credit": "NASA / JPL · ESA/NASA/JPL-Caltech",
-    "nasa_id": "PIA25434",
-    "source": "https://images.nasa.gov/details/PIA25434",
-    "bytes": 72868
+    "title": "Chaos at the Heart of Orion",
+    "credit": "NASA / JPL-Caltech / STScI (NASA Image and Video Library)",
+    "nasa_id": "PIA01322",
+    "source": "https://images.nasa.gov/details/PIA01322",
+    "bytes": 229858
   },
   "ngc-2023.jpg": {
     "slug": "ngc-2023",
@@ -209,11 +209,11 @@
   "ngc-6618.jpg": {
     "slug": "ngc-6618",
     "file": "images/catalog/nebulae/ngc-6618.jpg",
-    "title": "SOFIA reveals how the Swan Nebula hatched",
-    "credit": "NASA / JPL · NASA/SOFIA/Lim, De Buizer, & Radomski et al.; ESA/Herschel; NASA/JPL-Caltech",
-    "nasa_id": "PIA23409",
-    "source": "https://images.nasa.gov/details/PIA23409",
-    "bytes": 125974
+    "title": "Celestial Sea of Stars",
+    "credit": "NASA / JPL-Caltech / Univ. of Wisc. (NASA Image and Video Library)",
+    "nasa_id": "PIA12071",
+    "source": "https://images.nasa.gov/details/PIA12071",
+    "bytes": 460895
   },
   "ngc-2024.jpg": {
     "slug": "ngc-2024",

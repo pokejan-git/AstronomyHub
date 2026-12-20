@@ -197,15 +197,6 @@
     "source": "https://images.nasa.gov/details/KSC-08pd1136",
     "bytes": 50109
   },
-  "telescope-euclid": {
-    "key": "telescope-euclid",
-    "file": "images/catalog/telescopes/euclid.jpg",
-    "nasa_id": "PIA25783",
-    "title": "Euclid Spacecraft in Cleanroom",
-    "credit": "NASA / JPL · ESA",
-    "source": "https://images.nasa.gov/details/PIA25783",
-    "bytes": 41028
-  },
   "telescope-swift-gamma-ray-burst-mission": {
     "key": "telescope-swift-gamma-ray-burst-mission",
     "file": "images/catalog/telescopes/swift-gamma-ray-burst-mission.jpg",

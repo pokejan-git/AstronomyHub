@@ -1,7 +1,6 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="google-adsense-account" content="ca-pub-8855703580637544">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AstronomyHub | Explore Space and Astronomy</title>
@@ -261,6 +260,28 @@
         <path d="M10 15h3M10 30h3" opacity=".4"/>
       </g>
     </symbol>
+
+    <symbol id="icon-supernova">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="24" cy="24" r="4.2" fill="currentColor" fill-opacity=".45"/>
+        <circle cx="24" cy="24" r="10.5" opacity=".5"/>
+        <path d="M24 3.5v7.5M24 37v7.5M3.5 24H11M37 24h7.5M9.5 9.5l5.3 5.3M33.2 33.2l5.3 5.3M38.5 9.5l-5.3 5.3M14.8 33.2l-5.3 5.3"/>
+        <path d="M12 36c4-4.5 7-6.5 12-7.5M36 12c-4 4.5-7 6.5-12 7.5" opacity=".45"/>
+        <circle cx="38.5" cy="12.5" r="1.4" fill="currentColor" stroke="none"/>
+        <circle cx="9" cy="17" r="1" fill="currentColor" stroke="none" opacity=".7"/>
+      </g>
+    </symbol>
+    <symbol id="icon-tidal-locking">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="18" cy="24" r="7" fill="currentColor" fill-opacity=".16"/>
+        <circle cx="36" cy="18" r="4" fill="currentColor" fill-opacity=".22"/>
+        <ellipse cx="18" cy="24" rx="16" ry="7.5" opacity=".35" stroke-dasharray="3 4"/>
+        <path d="M25 24h4" opacity=".7"/>
+        <path d="M32 18l-3 2.2M32 18l-1.2-3.4" opacity=".9"/>
+        <circle cx="39.5" cy="18" r="1" fill="#ff7a7a" stroke="none"/>
+        <path d="M11 24c2.5-2.5 6-2.5 8.5 0" opacity=".35"/>
+      </g>
+    </symbol>
   </svg>
 
   <header class="site-header">
@@ -278,6 +299,7 @@
         <a href="pages/terms.html">Terms</a>
         <a href="pages/disclaimer.html">Disclaimer</a>
         <a href="pages/copyright.html">Copyright</a>
+        <a href="pages/privacy-policy.html">Privacy Policy</a>
       </nav>
     </div>
   </header>
@@ -292,7 +314,7 @@
         <p class="hero-lead">From our nearby Sun to far-off galaxies, AstronomyHub breaks down the universe in plain language. Browse original guides to worlds, stars, cosmic mysteries, and the missions that help us understand them.</p>
         <button class="hero-ai-btn" type="button" data-chat-open>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"></path><circle cx="12" cy="12" r="4"></circle></svg>
-          Ask the cosmos — AI guide
+          Ask the cosmos â€” AI guide
         </button>
         <div class="hero-stats">
           <div class="stat-pill"><strong>13.8B yrs</strong><span>Age of the universe</span></div>
@@ -373,6 +395,19 @@
           <div class="card-top"><span class="topic-icon topic-icon-stars" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><use href="#icon-stars"></use></svg></span><span class="tag deep">Deep Space</span></div>
           <h3>Stars</h3>
           <p>How stars form, shine, and end their lives, creating the elements that make planets and people possible.</p>
+          <span class="card-link">Explore topic</span>
+        </a>
+
+        <a class="topic-card" href="pages/supernova-simulator.html" data-category="deep" data-keywords="supernova simulation simulator stellar evolution core collapse explosion neutron star black hole massive star interactive">
+          <div class="card-top"><span class="topic-icon topic-icon-supernova" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><use href="#icon-supernova"></use></svg></span><span class="tag deep">Deep Space</span></div>
+          <h3>Supernova Simulation</h3>
+          <p>Evolve a massive star, trigger a core-collapse supernova, and watch the blast leave behind a neutron star or black hole.</p>
+          <span class="card-link">Explore topic</span>
+        </a>
+        <a class="topic-card" href="pages/tidal-locking.html" data-category="solar" data-keywords="tidal locking synchronous rotation moon orbit earth pluto charon europa gravity tidal bulges libration interactive simulator">
+          <div class="card-top"><span class="topic-icon topic-icon-moons" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><use href="#icon-tidal-locking"></use></svg></span><span class="tag solar">Solar System</span></div>
+          <h3>Tidal Locking Simulator</h3>
+          <p>See why the Moon keeps the same face toward Earth. Compare rotation and orbit, explore real systems, and watch tidal locking evolve.</p>
           <span class="card-link">Explore topic</span>
         </a>
 
@@ -569,8 +604,8 @@
           <span class="gallery-caption"><strong>Lava world</strong><small>Image: NASA / JPL</small></span>
         </a>
         <a class="gallery-item" href="pages/cosmology.html">
-          <img src="images/cosmology.jpg" alt="Best Map Ever of the Universe" loading="lazy" decoding="async">
-          <span class="gallery-caption"><strong>Cosmic microwave background</strong><small>Image: NASA / JPL</small></span>
+          <img src="images/cosmology.jpg" alt="WMAP 9-year all-sky map of the cosmic microwave background" loading="lazy" decoding="async">
+          <span class="gallery-caption"><strong>Cosmic microwave background</strong><small>Image: NASA / WMAP Science Team (NASA Science)</small></span>
         </a>
       </div>
       <p class="gallery-credit">Image credits are shown on each card. Many NASA images are available for public use; check the original source for specific reuse terms. Select an image to open its topic.</p>
@@ -621,6 +656,8 @@
         <a href="pages/exoplanets.html">Exoplanets</a>
         <a href="pages/astrobiology.html">Life Beyond Earth</a>
         <a href="pages/what-if.html">What If...</a>
+        <a href="pages/supernova-simulator.html">Supernova Simulator</a>
+        <a href="pages/tidal-locking.html">Tidal Locking Simulator</a>
         <a href="pages/astronomy-history.html">History of Astronomy</a>
         <a href="pages/space-missions.html">Space Missions</a>
         <a href="pages/space-telescopes.html">Space Telescopes</a>
@@ -637,17 +674,18 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>© 2026 AstronomyHub. For curious minds everywhere.</p>
+      <p>&copy; 2026 AstronomyHub. For curious minds everywhere.</p>
       <p>Topic summaries are based on publicly available information from NASA, ESA, and the IAU.</p>
+      <p><a href="pages/privacy-policy.html">Privacy Policy</a> &middot; Contact: <a href="mailto:jainilchauhan238@gmail.com">jainilchauhan238@gmail.com</a></p>
     </div>
-        <div class="container footer-legal">
-      <p class="footer-legal-title">? 2026 AstronomyHub. All rights reserved.</p>
+    <div class="container footer-legal">
+      <p class="footer-legal-title">&copy; 2026 AstronomyHub. All rights reserved.</p>
       <p>AstronomyHub is an independent learning project built to make space science easier to understand.</p>
       <p>Our topic summaries are written in our own words using publicly available information from trusted sources such as NASA, ESA, and the International Astronomical Union (IAU). This site is meant for educational use.</p>
       <p><strong>Independent project:</strong> AstronomyHub is not affiliated with, endorsed by, or officially connected to NASA, ESA, the IAU, or any other organization.</p>
       <p><strong>Copyright and credits:</strong> Original text, layout, and site graphics belong to AstronomyHub unless noted otherwise. Third-party images and media belong to their respective owners and are credited where shown.</p>
       <p><strong>Accuracy note:</strong> Space science changes quickly. We do our best to keep pages clear and up to date, but some details may change as new research is published.</p>
-      <p>For corrections, credit questions, or copyright concerns, please contact us through the site's contact page.</p>
+      <p>For corrections, credit questions, or copyright concerns, contact <a href="mailto:jainilchauhan238@gmail.com">jainilchauhan238@gmail.com</a> or see our <a href="pages/privacy-policy.html">Privacy Policy</a>.</p>
     </div>
   </footer>
 
@@ -656,3 +694,7 @@
   <script src="js/main.js"></script>
 </body>
 </html>
+
+
+
+

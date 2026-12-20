@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Solar System · AstronomyHub</title>
+  <title>The Solar System Â· AstronomyHub</title>
   <meta name="description" content="A clear, original guide to the Solar System: how it formed, how it is laid out, and the planets, belts, and distant regions that orbit the Sun.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='%23ffb347'/><ellipse cx='50' cy='50' rx='48' ry='14' fill='none' stroke='%235ad1ff' stroke-width='6' transform='rotate(-18 50 50)'/></svg>">
   <link rel="stylesheet" href="../css/style.css">
@@ -26,6 +26,7 @@
         <a href="terms.html">Terms</a>
         <a href="disclaimer.html">Disclaimer</a>
         <a href="copyright.html">Copyright</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
       </nav>
     </div>
   </header>
@@ -62,38 +63,45 @@
       <section class="article reveal" id="live-positions" aria-labelledby="live-positions-title">
         <h2 id="live-positions-title">Real-time planet positions (live)</h2>
         <p>This animated, top-down map shows the approximate positions of the eight planets around the Sun. Positions are calculated in your browser from orbital elements for the simulated date and time (orbit sizes to scale; planet sizes not to scale).</p>
-        <div style="display:flex;gap:0.75rem;flex-wrap:wrap;align-items:center;margin:0.75rem 0 0.5rem;">
-          <label for="orrery-speed" style="font-weight:600;">Speed:</label>
-          <select id="orrery-speed" style="padding:0.4rem 0.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.2);background:#0f1a2e;color:#fff;">
-            <option value="1">Real time</option>
-            <option value="3600">1 hour / sec</option>
-            <option value="86400" selected>1 day / sec</option>
-            <option value="604800">1 week / sec</option>
-            <option value="2592000">30 days / sec</option>
-            <option value="31536000">1 year / sec</option>
-          </select>
-          <label for="orrery-view" style="font-weight:600;">View:</label>
-          <select id="orrery-view" style="padding:0.4rem 0.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.2);background:#0f1a2e;color:#fff;">
-            <option value="all" selected>All planets</option>
-            <option value="inner">Inner planets (zoomed)</option>
-          </select>
-          <label for="orrery-scale" style="font-weight:600;">Spacing:</label>
-          <select id="orrery-scale" style="padding:0.4rem 0.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.2);background:#0f1a2e;color:#fff;">
-            <option value="balanced" selected>Balanced (easy to see)</option>
-            <option value="true">True distance</option>
-          </select>
-          <button id="orrery-play" class="btn" type="button" style="cursor:pointer;">Pause</button>
-          <button id="orrery-now" class="btn" type="button" style="cursor:pointer;">Jump to now</button>
+        <div class="orrery-controls">
+          <label class="orrery-label" for="orrery-speed">Speed
+            <select id="orrery-speed" class="orrery-select">
+              <option value="1">Real time</option>
+              <option value="3600">1 hour / sec</option>
+              <option value="86400" selected>1 day / sec</option>
+              <option value="604800">1 week / sec</option>
+              <option value="2592000">30 days / sec</option>
+              <option value="31536000">1 year / sec</option>
+            </select>
+          </label>
+          <label class="orrery-label" for="orrery-view">View
+            <select id="orrery-view" class="orrery-select">
+              <option value="all" selected>All planets</option>
+              <option value="inner">Inner planets (zoomed)</option>
+            </select>
+          </label>
+          <label class="orrery-label" for="orrery-scale">Spacing
+            <select id="orrery-scale" class="orrery-select">
+              <option value="balanced" selected>Balanced (easy to see)</option>
+              <option value="true">True distance</option>
+            </select>
+          </label>
+          <div class="orrery-actions">
+            <button id="orrery-play" class="orrery-btn" type="button">Pause</button>
+            <button id="orrery-now" class="orrery-btn orrery-btn-ghost" type="button">Jump to now</button>
+          </div>
         </div>
         <p id="orrery-time" class="note">Calculating positions...</p>
-        <div style="display:block;">
-          <canvas id="orrery-canvas" width="1600" height="1600" style="display:block;width:min(1600px,96vw);max-width:96vw;height:auto;margin-left:calc(50% - min(800px,48vw));margin-right:calc(50% - min(800px,48vw));border:1px solid rgba(255,255,255,0.12);border-radius:12px;background:#070d1a;" aria-label="Animated solar system planet position diagram" role="img"></canvas>
-          <div style="margin-top:1rem;max-width:700px;">
+        <div class="orrery-layout">
+          <div class="orrery-canvas-wrap">
+            <canvas id="orrery-canvas" width="1600" height="1600" aria-label="Animated solar system planet position diagram" role="img"></canvas>
+          </div>
+          <div class="orrery-table-wrap">
             <table class="data-table" aria-label="Current planet positions">
               <thead><tr><th>Planet</th><th>Ecliptic longitude</th><th>Distance from Sun</th></tr></thead>
               <tbody id="orrery-table-body"></tbody>
             </table>
-            <p class="note" style="margin-top:0.75rem;">Note: positions are approximate (simplified Keplerian elements, JPL/NASA basis) for educational visualization, not spacecraft navigation. Use fast-forward to see future positions.</p>
+            <p class="note orrery-note">Note: positions are approximate (simplified Keplerian elements, JPL/NASA basis) for educational visualization, not spacecraft navigation. Use fast-forward to see future positions.</p>
           </div>
         </div>
       </section>
@@ -101,7 +109,7 @@
       <article class="article">
         <h2>One star and its family of worlds</h2>
         <p>The Solar System includes everything that orbits our Sun: eight major planets, five recognized dwarf planets, hundreds of moons, and huge numbers of rocky and icy leftovers. This whole neighborhood sits in the Milky Way's Orion Arm, far from the galaxy's center, and takes hundreds of millions of years to complete one galactic orbit.</p>
-        <p>The Sun holds almost all the system's mass — <strong>99.86 percent</strong> — and Jupiter makes up most of the remainder. The gaps between the worlds are immense: if the entire span of the planetary system were wound around Earth's orbit, the resulting sphere would still reach only part of the way to the Moon.</p>
+        <p>The Sun holds almost all the system's mass â€” <strong>99.86 percent</strong> â€” and Jupiter makes up most of the remainder. The gaps between the worlds are immense: if the entire span of the planetary system were wound around Earth's orbit, the resulting sphere would still reach only part of the way to the Moon.</p>
 
         <h2>Birth of the Solar System</h2>
         <p>About 4.6 billion years ago, a cold cloud of gas and dust collapsed and flattened into a spinning disk. The center became dense and hot enough to form the Sun. In the surrounding disk, dust grains stuck together, building larger bodies called <strong>planetesimals</strong> that eventually grew into young planets.</p>
@@ -120,25 +128,25 @@
             <thead><tr><th>Region</th><th>Distance from Sun</th><th>What it contains</th></tr></thead>
             <tbody>
               <tr><td><strong>The Sun</strong></td><td>Center</td><td>A G-type star that holds nearly all the system's mass</td></tr>
-              <tr><td><strong>Inner planets</strong></td><td>0.4 – 1.5 AU</td><td>Mercury, Venus, Earth and Mars — small worlds of rock</td></tr>
-              <tr><td><strong>Asteroid belt</strong></td><td>2.2 – 3.2 AU</td><td>Rocky leftovers, including dwarf planet Ceres</td></tr>
-              <tr><td><strong>Outer planets</strong></td><td>5.2 – 30 AU</td><td>Jupiter, Saturn, Uranus and Neptune — giant planets with rings</td></tr>
-              <tr><td><strong>Kuiper belt</strong></td><td>~30 – 50 AU</td><td>Icy bodies including Pluto, Eris, Makemake, and Haumea</td></tr>
-              <tr><td><strong>Scattered disc</strong></td><td>~30 – 100+ AU</td><td>Scattered icy bodies on stretched orbits</td></tr>
-              <tr><td><strong>Oort cloud</strong></td><td>~2,000 – 100,000 AU</td><td>A distant, inferred shell of icy comet sources</td></tr>
+              <tr><td><strong>Inner planets</strong></td><td>0.4 â€“ 1.5 AU</td><td>Mercury, Venus, Earth and Mars â€” small worlds of rock</td></tr>
+              <tr><td><strong>Asteroid belt</strong></td><td>2.2 â€“ 3.2 AU</td><td>Rocky leftovers, including dwarf planet Ceres</td></tr>
+              <tr><td><strong>Outer planets</strong></td><td>5.2 â€“ 30 AU</td><td>Jupiter, Saturn, Uranus and Neptune â€” giant planets with rings</td></tr>
+              <tr><td><strong>Kuiper belt</strong></td><td>~30 â€“ 50 AU</td><td>Icy bodies including Pluto, Eris, Makemake, and Haumea</td></tr>
+              <tr><td><strong>Scattered disc</strong></td><td>~30 â€“ 100+ AU</td><td>Scattered icy bodies on stretched orbits</td></tr>
+              <tr><td><strong>Oort cloud</strong></td><td>~2,000 â€“ 100,000 AU</td><td>A distant, inferred shell of icy comet sources</td></tr>
             </tbody>
           </table>
         </div>
 
         <h2>The heliosphere and its boundary</h2>
-        <p>The Sun constantly releases a flood of charged particles — the solar wind — moving at hundreds of kilometers per second, and this outflow puffs up a vast bubble called the <strong>heliosphere</strong>. Where the outward push of that wind matches the pressure of the interstellar medium, some 120 AU from the Sun, lies the bubble's boundary, the <strong>heliopause</strong>. Voyager 1 crossed it in August 2012, and Voyager 2 did the same in November 2018; they remain the only human-built craft to reach interstellar space. Voyager 1 has now traveled more than 25 billion kilometers from the Sun.</p>
+        <p>The Sun constantly releases a flood of charged particles â€” the solar wind â€” moving at hundreds of kilometers per second, and this outflow puffs up a vast bubble called the <strong>heliosphere</strong>. Where the outward push of that wind matches the pressure of the interstellar medium, some 120 AU from the Sun, lies the bubble's boundary, the <strong>heliopause</strong>. Voyager 1 crossed it in August 2012, and Voyager 2 did the same in November 2018; they remain the only human-built craft to reach interstellar space. Voyager 1 has now traveled more than 25 billion kilometers from the Sun.</p>
 
         <h2>The Solar System's record holders</h2>
         <ul>
-          <li><strong>Hottest planet:</strong> Venus, at roughly 465°C — hotter than Mercury despite circling the Sun at a greater distance, because a runaway greenhouse effect traps its heat.</li>
-          <li><strong>Largest planet:</strong> Jupiter, about 139,820 km across — outweighing all the Solar System's other planets combined.</li>
-          <li><strong>Coldest planet:</strong> Uranus, where the thermometer can sink to about −224°C.</li>
-          <li><strong>Tallest volcano:</strong> Olympus Mons on Mars, rising some 22 km — roughly two and a half Everests stacked up.</li>
+          <li><strong>Hottest planet:</strong> Venus, at roughly 465Â°C â€” hotter than Mercury despite circling the Sun at a greater distance, because a runaway greenhouse effect traps its heat.</li>
+          <li><strong>Largest planet:</strong> Jupiter, about 139,820 km across â€” outweighing all the Solar System's other planets combined.</li>
+          <li><strong>Coldest planet:</strong> Uranus, where the thermometer can sink to about âˆ’224Â°C.</li>
+          <li><strong>Tallest volcano:</strong> Olympus Mons on Mars, rising some 22 km â€” roughly two and a half Everests stacked up.</li>
           <li><strong>Longest canyon system:</strong> Valles Marineris on Mars, stretching more than 4,000 km.</li>
           <li><strong>Fastest winds:</strong> Neptune, where winds can reach roughly 2,100 km/h.</li>
         </ul>
@@ -195,6 +203,8 @@
         <a href="exoplanets.html">Exoplanets</a>
         <a href="astrobiology.html">Life Beyond Earth</a>
         <a href="what-if.html">What If...</a>
+        <a href="supernova-simulator.html">Supernova Simulator</a>
+        <a href="tidal-locking.html">Tidal Locking Simulator</a>
         <a href="astronomy-history.html">History of Astronomy</a>
         <a href="space-missions.html">Space Missions</a>
         <a href="space-telescopes.html">Space Telescopes</a>
@@ -211,7 +221,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>© 2026 AstronomyHub. Made for curious minds.</p>
+      <p>Â© 2026 AstronomyHub. Made for curious minds.</p>
       <p>Topic summaries are based on publicly available information from NASA, ESA, and the IAU.</p>
     </div>
   </footer>
@@ -222,3 +232,4 @@
   <script src="../js/main.js"></script>
 </body>
 </html>
+

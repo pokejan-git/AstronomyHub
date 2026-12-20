@@ -120,6 +120,8 @@
   }
 
   var NEBULA_CREDITS = {
+    "ngc-1976.jpg": "NASA / JPL-Caltech / STScI (NASA Image and Video Library)",
+    "ngc-6618.jpg": "NASA / JPL-Caltech / Univ. of Wisc. (NASA Image and Video Library)",
     "ngc-6611.jpg": "NASA / GSFC",
     "ngc-3372.jpg": "NASA / STScI (Webb)",
     "ngc-6720.jpg": "NASA / GSFC",
