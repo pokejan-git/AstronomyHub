@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-label="Equuleus (Equ) star chart">
+  <defs>
+    <radialGradient id="bg-equ" cx="50%" cy="48%" r="68%">
+      <stop offset="0%" stop-color="#0e0f17"/>
+      <stop offset="58%" stop-color="#06070a"/>
+      <stop offset="100%" stop-color="#020203"/>
+    </radialGradient>
+    <clipPath id="cl-equ"><rect x="0" y="0" width="480" height="320"/></clipPath><radialGradient id="cl-equ-neb" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="rgba(232,230,255,0.10)"/><stop offset="55%" stop-color="rgba(255,217,138,0.05)"/><stop offset="100%" stop-color="rgba(0,0,0,0)"/></radialGradient>
+  </defs>
+  <rect width="480" height="320" fill="url(#bg-equ)"/>
+  
+  <g clip-path="url(#cl-equ)">
+    <ellipse cx="240.0" cy="162.0" rx="110.3" ry="96.5" fill="url(#cl-equ-neb)"/>
+    <g fill="none" stroke="rgba(255,255,255,0.048)" stroke-width="0.65"><path d="M480.3 309.7M421.3 310.5M362.5 311.0M303.9 311.4M245.4 311.5M186.9 311.4M128.3 311.1M69.5 310.6M10.5 309.9M-48.7 308.9"/><path d="M475.5 113.2M417.7 114.9M360.1 116.1M302.6 116.9M245.2 117.2M187.9 117.0M130.5 116.3M72.9 115.2M15.1 113.6M-43.0 111.5"/><path d="M451.0 329.8M450.2 270.8M449.1 212.0M447.7 153.2M446.0 94.5M444.0 35.7M441.7 -23.2"/><path d="M304.0 330.9M303.7 272.4M303.4 214.0M303.0 155.7M302.4 97.4M301.8 39.1M301.1 -19.4"/><path d="M157.5 330.8M157.8 272.3M158.2 213.9M158.8 155.6M159.4 97.3M160.2 38.9M161.0 -19.6"/><path d="M10.3 329.6M11.2 270.5M12.4 211.6M13.9 152.8M15.8 94.0M17.9 35.1M20.4 -23.9"/></g>
+    <g fill="none" stroke="rgba(230,230,245,0.15)" stroke-width="0.9" stroke-dasharray="3.5 3.5"><path d="M321.6 263.0L321.6 224.0L321.6 185.1L309.5 185.1L309.5 147.4L309.5 109.6L309.4 71.8L284.4 71.7L259.5 71.7L240.5 71.6L240.6 58.6L209.7 58.2L178.9 57.8L178.1 98.5L177.5 139.4L176.8 180.3L176.2 221.1L175.7 261.9L224.3 262.3L272.9 262.7L321.6 263.0L321.6 263.0"/></g>
+    <g><circle cx="91.2" cy="118.0" r="1.44" fill="#ffb87c" opacity="0.60"/><circle cx="407.7" cy="25.3" r="1.10" fill="#ffffff" opacity="0.46"/><circle cx="226.8" cy="209.4" r="1.03" fill="#ffffff" opacity="0.43"/><circle cx="430.4" cy="89.0" r="1.00" fill="#c9dcff" opacity="0.42"/><circle cx="379.5" cy="16.7" r="0.89" fill="#ffffff" opacity="0.38"/><circle cx="233.4" cy="117.0" r="0.88" fill="#ffffff" opacity="0.37"/><circle cx="418.3" cy="23.4" r="0.83" fill="#eef2ff" opacity="0.35"/><circle cx="253.2" cy="114.6" r="0.82" fill="#ffffff" opacity="0.35"/><circle cx="402.6" cy="113.6" r="0.72" fill="#fff0cc" opacity="0.31"/><circle cx="111.3" cy="267.1" r="0.71" fill="#ffd49c" opacity="0.30"/><circle cx="404.5" cy="301.1" r="0.69" fill="#ffd49c" opacity="0.30"/><circle cx="192.8" cy="178.9" r="0.69" fill="#eef2ff" opacity="0.30"/><circle cx="322.6" cy="44.2" r="0.68" fill="#ffd49c" opacity="0.29"/><circle cx="307.9" cy="227.7" r="0.67" fill="#ffffff" opacity="0.29"/><circle cx="308.0" cy="227.7" r="0.65" fill="#ffffff" opacity="0.28"/><circle cx="99.0" cy="200.0" r="0.65" fill="#ffb87c" opacity="0.28"/><circle cx="425.8" cy="55.4" r="0.63" fill="#eef2ff" opacity="0.27"/><circle cx="408.2" cy="88.2" r="0.62" fill="#eef2ff" opacity="0.27"/><circle cx="309.9" cy="100.5" r="0.60" fill="#ffd49c" opacity="0.26"/><circle cx="322.8" cy="66.7" r="0.59" fill="#eef2ff" opacity="0.26"/><circle cx="31.2" cy="73.4" r="0.59" fill="#eef2ff" opacity="0.26"/><circle cx="362.2" cy="193.8" r="0.58" fill="#eef2ff" opacity="0.25"/><circle cx="5.4" cy="297.9" r="0.57" fill="#ffd49c" opacity="0.25"/><circle cx="12.0" cy="52.2" r="0.57" fill="#ffffff" opacity="0.25"/><circle cx="281.2" cy="204.4" r="0.56" fill="#ffb87c" opacity="0.25"/><circle cx="73.9" cy="258.0" r="0.56" fill="#eef2ff" opacity="0.25"/><circle cx="8.5" cy="147.6" r="0.56" fill="#ffb87c" opacity="0.24"/><circle cx="117.1" cy="198.4" r="0.56" fill="#ffffff" opacity="0.24"/><circle cx="98.3" cy="285.7" r="0.56" fill="#ffb87c" opacity="0.24"/><circle cx="402.9" cy="50.5" r="0.55" fill="#ffb87c" opacity="0.24"/><circle cx="201.6" cy="168.4" r="0.52" fill="#ffb87c" opacity="0.23"/><circle cx="277.0" cy="195.5" r="0.48" fill="#ffffff" opacity="0.21"/><circle cx="91.9" cy="22.4" r="0.48" fill="#fff0cc" opacity="0.21"/><circle cx="212.5" cy="93.7" r="0.47" fill="#ffb87c" opacity="0.21"/><circle cx="302.7" cy="165.1" r="0.47" fill="#ffffff" opacity="0.21"/><circle cx="12.6" cy="177.9" r="0.46" fill="#c9dcff" opacity="0.21"/></g>
+    <g fill="none" stroke="#c9c5e8" stroke-width="3.6" stroke-opacity="0.22" stroke-linecap="round" stroke-linejoin="round"><path d="M226.8 209.4L233.4 117.0L253.2 114.6"/></g>
+    <g fill="none" stroke="#f2f2fa" stroke-width="1.35" stroke-opacity="0.92" stroke-linecap="round" stroke-linejoin="round"><path d="M226.8 209.4L233.4 117.0L253.2 114.6"/></g>
+    <g><circle cx="226.8" cy="209.4" r="6.5" fill="#ffffff" opacity="0.16"/><circle cx="226.8" cy="209.4" r="2.11" fill="#ffffff"/><circle cx="233.4" cy="117.0" r="5.9" fill="#ffffff" opacity="0.16"/><circle cx="233.4" cy="117.0" r="1.90" fill="#ffffff"/><circle cx="253.2" cy="114.6" r="5.6" fill="#ffffff" opacity="0.16"/><circle cx="253.2" cy="114.6" r="1.81" fill="#ffffff"/></g>
+    
+    <text x="468.0" y="309.0" text-anchor="end" fill="rgba(255,255,255,0.34)" font-family="Consolas,ui-monospace,monospace" font-size="8" letter-spacing="0.4">RA 21h 13m · +08°</text>
+  </g>
+  <g transform="translate(13,13)">
+    <circle cx="4.5" cy="6.5" r="2.2" fill="#e6e4f4"/>
+    <text x="11" y="9.5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" letter-spacing="1.2"><tspan fill="rgba(255,255,255,0.88)" font-size="9.5" font-weight="700">EQU</tspan><tspan fill="#e4e4f0" fill-opacity="0.78" font-size="8" font-weight="600">  ·  EQUATORIAL</tspan></text>
+  </g>
+  <g transform="translate(458,18)" opacity="0.46">
+    <path d="M0 9V0M-3 3.2 0 0l3 3.2" fill="none" stroke="#ffffff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="-4" text-anchor="middle" fill="#ffffff" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="6.5" font-weight="700">N</text>
+  </g>
+  <rect x="0.5" y="0.5" width="479" height="319" fill="none" stroke="rgba(255,255,255,0.06)"/>
+</svg>

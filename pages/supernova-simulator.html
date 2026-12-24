@@ -1,0 +1,262 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supernova Simulation | AstronomyHub</title>
+  <meta name="description" content="Interactive supernova simulator: evolve a massive star, trigger core collapse, and watch a supernova explosion form a neutron star or black hole.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='%23ffb347'/><ellipse cx='50' cy='50' rx='48' ry='14' fill='none' stroke='%235ad1ff' stroke-width='6' transform='rotate(-18 50 50)'/></svg>">
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- SEO & Structured Data -->
+  <link rel="canonical" href="https://astronomyhub.vercel.app/pages/supernova-simulator.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AstronomyHub">
+  <meta property="og:title" content="Supernova Simulation | AstronomyHub">
+  <meta property="og:description" content="Interactive supernova simulator: evolve a massive star, trigger core collapse, and watch a supernova explosion form a neutron star or black hole.">
+  <meta property="og:url" content="https://astronomyhub.vercel.app/pages/supernova-simulator.html">
+  <meta property="og:image" content="https://astronomyhub.vercel.app/images/solar-system.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Supernova Simulation | AstronomyHub">
+  <meta name="twitter:description" content="Interactive supernova simulator: evolve a massive star, trigger core collapse, and watch a supernova explosion form a neutron star or black hole.">
+  <meta name="twitter:image" content="https://astronomyhub.vercel.app/images/solar-system.jpg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Supernova Simulation","description":"Interactive supernova simulator: evolve a massive star, trigger core collapse, and watch a supernova explosion form a neutron star or black hole.","url":"https://astronomyhub.vercel.app/pages/supernova-simulator.html","image":"https://astronomyhub.vercel.app/images/solar-system.jpg","inLanguage":"en","dateModified":"2026-12-24","author":{"@type":"Organization","name":"AstronomyHub"},"publisher":{"@type":"Organization","name":"AstronomyHub","url":"https://astronomyhub.vercel.app/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://astronomyhub.vercel.app/pages/supernova-simulator.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://astronomyhub.vercel.app/"},{"@type":"ListItem","position":2,"name":"Supernova Simulation","item":"https://astronomyhub.vercel.app/pages/supernova-simulator.html"}]}]}</script>
+  <!-- /SEO & Structured Data -->
+</head>
+<body class="sn-page">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Astronomy<span>Hub</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../index.html">Home</a>
+        <a href="solar-system.html">Solar System</a>
+        <a href="galaxies.html">Deep Space</a>
+        <a href="space-missions.html">Exploration</a>
+        <a href="about.html">About Us</a>
+        <a href="terms.html">Terms</a>
+        <a href="disclaimer.html">Disclaimer</a>
+        <a href="copyright.html">Copyright</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero sn-hero">
+      <span class="page-orb orb-stars" aria-hidden="true"></span>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a><span aria-hidden="true">/</span><span>Supernova Simulation</span>
+        </nav>
+        <p class="eyebrow">Interactive stellar evolution lab</p>
+        <h1>Supernova Simulation</h1>
+        <p class="lead">Evolve a massive star from its stable main-sequence life to a catastrophic core collapse and supernova explosion. Adjust mass, trigger the blast, and see whether the core becomes a neutron star or a black hole.</p>
+      </div>
+    </section>
+
+    <div class="container content sn-layout">
+      <section class="sn-sim" aria-label="Supernova simulator">
+        <div class="sn-stage-wrap">
+          <div class="sn-stage-top">
+            <div>
+              <span class="sn-badge" id="sn-stage-badge">Stage 1 of 6</span>
+              <h2 class="sn-stage-title" id="sn-stage-title">Main Sequence Star</h2>
+            </div>
+            <div class="sn-stage-actions">
+              <button class="sn-btn sn-btn-ghost" id="sn-sound-btn" type="button" aria-pressed="true" title="Toggle sound">Sound: ON</button>
+            </div>
+          </div>
+
+          <div class="sn-canvas-frame">
+            <canvas id="sn-canvas" width="1200" height="760" aria-label="Supernova simulation canvas showing a star evolving and exploding" role="img"></canvas>
+            <div class="sn-canvas-overlay">
+              <div class="sn-overlay-left">
+                <div class="sn-overlay-pill"><span class="sn-dot"></span><span id="sn-overlay-stage">Main sequence</span></div>
+              </div>
+              <div class="sn-overlay-right" id="sn-overlay-time">t + 0.0 Myr</div>
+            </div>
+          </div>
+
+          <div class="sn-progress" aria-label="Simulation progress">
+            <div class="sn-progress-bar"><div class="sn-progress-fill" id="sn-progress-fill" style="width:8%"></div></div>
+            <div class="sn-progress-meta">
+              <span id="sn-progress-label">Progress: 8%</span>
+              <span id="sn-progress-hint">Stable hydrogen fusion in the core</span>
+            </div>
+          </div>
+
+          <p class="sn-stage-desc" id="sn-stage-desc">
+            A massive star spends most of its life on the main sequence, fusing hydrogen into helium in its core. The outward pressure from fusion balances gravity, keeping the star stable.
+          </p>
+        </div>
+
+        <div class="sn-dashboard">
+          <div class="sn-panel">
+            <div class="sn-panel-head">
+              <h3>Simulation Controls</h3>
+              <p class="sn-panel-sub">Configure the star and run the evolution.</p>
+            </div>
+
+            <div class="sn-control">
+              <label class="sn-label" for="sn-mass">Star mass <span class="sn-label-val" id="sn-mass-val">20 M☉</span></label>
+              <select id="sn-mass" class="sn-select">
+                <option value="8">8 M☉ (lower-mass massive star)</option>
+                <option value="12">12 M☉</option>
+                <option value="15">15 M☉</option>
+                <option value="20" selected>20 M☉</option>
+                <option value="25">25 M☉</option>
+                <option value="40">40 M☉ (very massive)</option>
+              </select>
+            </div>
+
+            <div class="sn-control">
+              <label class="sn-label" for="sn-speed">Simulation speed <span class="sn-label-val" id="sn-speed-val">1x</span></label>
+              <select id="sn-speed" class="sn-select">
+                <option value="0.5">0.5x (slow)</option>
+                <option value="1" selected>1x (normal)</option>
+                <option value="2">2x (fast)</option>
+                <option value="4">4x (very fast)</option>
+              </select>
+            </div>
+
+            <div class="sn-control">
+              <label class="sn-label" for="sn-density">Particle density <span class="sn-label-val" id="sn-density-val">70%</span></label>
+              <input id="sn-density" class="sn-range" type="range" min="20" max="100" value="70" step="5">
+              <div class="sn-range-ticks"><span>Low</span><span>High</span></div>
+            </div>
+
+            <div class="sn-control">
+              <label class="sn-label" for="sn-intensity">Explosion intensity <span class="sn-label-val" id="sn-intensity-val">75%</span></label>
+              <input id="sn-intensity" class="sn-range" type="range" min="30" max="100" value="75" step="5">
+              <div class="sn-range-ticks"><span>Subtle</span><span>Extreme</span></div>
+            </div>
+
+            <div class="sn-buttons">
+              <button class="sn-btn sn-btn-primary" id="sn-start" type="button">Start Simulation</button>
+              <button class="sn-btn sn-btn-accent" id="sn-trigger" type="button">Trigger Supernova</button>
+              <button class="sn-btn" id="sn-pause" type="button">Pause</button>
+              <button class="sn-btn sn-btn-ghost" id="sn-reset" type="button">Reset</button>
+            </div>
+            <p class="sn-hint" id="sn-hint">Tip: Start the simulation, then trigger the supernova when the star reaches the red supergiant stage (or trigger it anytime to see the collapse).</p>
+          </div>
+
+          <div class="sn-panel sn-panel-stats">
+            <div class="sn-panel-head">
+              <h3>Live Star Data</h3>
+              <p class="sn-panel-sub">Simplified educational values that update with the simulation.</p>
+            </div>
+            <div class="sn-stats">
+              <div class="sn-stat"><span class="sn-stat-label">Selected mass</span><span class="sn-stat-value" id="stat-mass">20 M☉</span></div>
+              <div class="sn-stat"><span class="sn-stat-label">Current stage</span><span class="sn-stat-value" id="stat-stage">Main sequence</span></div>
+              <div class="sn-stat"><span class="sn-stat-label">Surface temperature</span><span class="sn-stat-value" id="stat-temp">35,000 K</span></div>
+              <div class="sn-stat"><span class="sn-stat-label">Stellar radius</span><span class="sn-stat-value" id="stat-radius">8 R☉</span></div>
+              <div class="sn-stat"><span class="sn-stat-label">Core temperature</span><span class="sn-stat-value" id="stat-core">~3.0 × 10⁷ K</span><span class="sn-stat-note">illustrative</span></div>
+              <div class="sn-stat"><span class="sn-stat-label">Simulation progress</span><span class="sn-stat-value" id="stat-progress">8%</span></div>
+              <div class="sn-stat sn-stat-wide"><span class="sn-stat-label">Expected remnant</span><span class="sn-stat-value" id="stat-remnant">Neutron star</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sn-edu" aria-label="Supernova education">
+        <div class="sn-edu-grid">
+          <article class="article sn-card">
+            <h2>What is a supernova</h2>
+            <p>A <strong>supernova</strong> is the violent explosion of a star. In a core-collapse supernova, a massive star runs out of nuclear fuel, its core collapses under gravity, and the outer layers are blasted into space. For a brief time the explosion can outshine an entire galaxy.</p>
+            <p>The expanding debris enriches space with heavy elements like oxygen, silicon, and iron &mdash; the raw material for new stars, planets, and life.</p>
+          </article>
+          <article class="article sn-card">
+            <h2>Why do massive stars explode</h2>
+            <p>Massive stars fuse lighter elements into heavier ones in layers, like an onion. This releases energy that pushes outward against gravity. When the core fills with <strong>iron</strong>, fusion no longer produces energy. With support gone, gravity wins: the core collapses in milliseconds, rebounds, and drives a shockwave that tears the star apart.</p>
+          </article>
+          <article class="article sn-card">
+            <h2>Neutron star or black hole</h2>
+            <p>The remnant depends on the star's mass. Stars around 8–20 solar masses typically leave behind a <strong>neutron star</strong> &mdash; an ultra-dense city-sized object made mostly of neutrons. More massive stars can collapse further into a <strong>black hole</strong>, where gravity is so strong that not even light can escape.</p>
+          </article>
+          <article class="article sn-card">
+            <h2>Interesting facts</h2>
+            <ul class="sn-facts">
+              <li>A core collapse happens in less than a second.</li>
+              <li>A neutron star can pack more than the Sun's mass into a sphere about 20 km across.</li>
+              <li>Most of the explosion's energy is carried away by neutrinos, not light.</li>
+              <li>Supernova remnants like the Crab Nebula expand for thousands of years.</li>
+              <li>Elements heavier than iron are forged in extreme stellar events, including supernovae.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="sn-disclaimer"><strong>Scientific disclaimer:</strong> This is an educational visualization, not a full numerical stellar-evolution model. Values such as temperatures, radii, timescales, colours, and particle behaviour are simplified and stylized to illustrate the key ideas of core-collapse supernovae.</p>
+        <p class="sn-credits"><strong>Visual credits:</strong> Solar disc (SDO/AIA) and starfield (Pleiades) &mdash; NASA/JPL (PIA26681, PIA09262). Supernova remnant &mdash; NASA/JPL-Caltech/Herschel/Hubble (PIA17563) and Hubble Crab Nebula imagery. Pulsar and active-galaxy artist concepts &mdash; NASA/JPL-Caltech (PIA21085, ACD17-0168-12). Images resized, colour-graded, and composited for this simulation.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AstronomyHub home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Astronomy<span>Hub</span></span>
+        </a>
+        <p>A simple, offline-friendly guide to astronomy, from nearby planets to the farthest reaches we can observe.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Our Neighborhood</h4>
+        <a href="solar-system.html">The Solar System</a>
+        <a href="sun.html">The Sun</a>
+        <a href="planets.html">Planets</a>
+        <a href="dwarf-planets.html">Dwarf Planets</a>
+        <a href="moons.html">Moons</a>
+        <a href="asteroids-comets.html">Asteroids &amp; Comets</a>
+      </div>
+      <div class="footer-col">
+        <h4>Deep Space</h4>
+        <a href="stars.html">Stars</a>
+        <a href="neutron-stars.html">Neutron Stars</a>
+        <a href="black-holes.html">Black Holes</a>
+        <a href="galaxies.html">Galaxies</a>
+        <a href="quasars.html">Quasars</a>
+        <a href="nebulae.html">Nebulae</a>
+        <a href="gravitational-waves.html">Gravitational Waves</a>
+        <a href="dark-matter.html">Dark Matter</a>
+        <a href="cosmology.html">Cosmology</a>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="constellations.html">Constellations</a>
+        <a href="exoplanets.html">Exoplanets</a>
+        <a href="astrobiology.html">Life Beyond Earth</a>
+        <a href="what-if.html">What If...</a>
+        <a href="supernova-simulator.html">Supernova Simulator</a>
+        <a href="tidal-locking.html">Tidal Locking Simulator</a>
+        <a href="astronomy-history.html">History of Astronomy</a>
+        <a href="space-missions.html">Space Missions</a>
+        <a href="space-telescopes.html">Space Telescopes</a>
+      </div>
+      <div class="footer-col">
+        <h4>Frontier Theory</h4>
+        <a href="warp-drive.html">Warp Drive</a>
+        <a href="wormholes.html">Wormholes</a>
+        <a href="time-travel.html">Time Travel</a>
+        <a href="multiverse.html">Multiverse</a>
+        <a href="quantum-gravity.html">Quantum Gravity</a>
+        <a href="dyson-spheres.html">Dyson Spheres</a>
+        <a href="simulation-hypothesis.html">Simulation</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 AstronomyHub. For curious minds everywhere.</p>
+      <p>Topic summaries are based on publicly available information from NASA, ESA, and the IAU.</p>
+      <p class="footer-legal-links"><a href="about.html">About Us</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="disclaimer.html">Disclaimer</a> &middot; <a href="copyright.html">Copyright</a></p>
+    </div>
+  </footer>
+  <button class="scroll-top" aria-label="Scroll to top">&#8593;</button>
+  <script src="../js/astro-ai-kb.js"></script>
+  <script src="../js/astro-ai.js"></script>
+  <script src="../js/supernova-simulator.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

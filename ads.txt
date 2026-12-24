@@ -1,0 +1,5 @@
+# AstronomyHub ads.txt template (required lowercase filename at domain root for Google AdSense).
+# BEFORE submitting/going live with AdSense, replace the commented line below with the exact
+# line copied from your Google AdSense dashboard (Sites -> ads.txt), removing the leading '# '.
+#
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

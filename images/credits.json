@@ -1,0 +1,198 @@
+{
+  "solar-system": {
+    "file": "images/solar-system.jpg",
+    "nasa_id": "PIA11800",
+    "title": "Our Solar System Features Eight Planets",
+    "credit": "NASA / JPL",
+    "source": "https://images.nasa.gov/details/PIA11800"
+  },
+  "sun": {
+    "file": "images/sun.jpg",
+    "nasa_id": "PIA26681",
+    "title": "Image of Sun From NASA's Solar Dynamics Observatory",
+    "credit": "NASA / JPL",
+    "source": "https://images.nasa.gov/details/PIA26681"
+  },
+  "planets": {
+    "file": "images/planets.jpg",
+    "nasa_id": "PIA06193",
+    "title": "The Greatest Saturn Portrait ...Yet",
+    "credit": "NASA / JPL",
+    "source": "https://images.nasa.gov/details/PIA06193"
+  },
+  "dwarf-planets": {
+    "file": "images/dwarf-planets.jpg",
+    "nasa_id": "PIA19857",
+    "title": "Pluto in True Color",
+    "credit": "NASA / JPL",
+    "source": "https://images.nasa.gov/details/PIA19857"
+  },
+  "moons": {
+    "file": "images/moons.jpg",
+    "nasa_id": "PIA00405",
+    "title": "Earth Moon",
+    "credit": "NASA / JPL / USGS",
+    "source": "https://images.nasa.gov/details/PIA00405"
+  },
+  "asteroids-comets": {
+    "file": "images/asteroids-comets.jpg",
+    "nasa_id": "PIA17483",
+    "title": "Comet ISON Brings Holiday Fireworks",
+    "credit": "NASA / JPL",
+    "source": "https://images.nasa.gov/details/PIA17483"
+  },
+  "stars": {
+    "file": "images/stars.jpg",
+    "nasa_id": "PIA09262",
+    "title": "Pink Pleiades",
+    "credit": "NASA / JPL",
+    "source": "https://images.nasa.gov/details/PIA09262"
+  },
+  "neutron-stars": {
+    "file": "images/neutron-stars.jpg",
+    "nasa_id": "PIA21085",
+    "title": "Pulsar Artist Concept",
+    "credit": "NASA / JPL",
+    "source": "https://images.nasa.gov/details/PIA21085"
+  },
+  "black-holes": {
+    "file": "images/black-holes.jpg",
+    "nasa_id": "ACD17-0168-12",
+    "title": "Active Galactic Nucleus",
+    "credit": "NASA / ARC",
+    "source": "https://images.nasa.gov/details/ACD17-0168-12"
+  },
+  "galaxies": {
+    "file": "images/galaxies.jpg",
+    "nasa_id": "PIA04921",
+    "title": "Andromeda Galaxy",
+    "credit": "NASA / JPL",
+    "source": "https://images.nasa.gov/details/PIA04921"
+  },
+  "quasars": {
+    "file": "images/quasars.jpg",
+    "nasa_id": "PIA16114",
+    "title": "Quasar Drenched in Water Vapor Artist Concept",
+    "credit": "NASA / JPL",
+    "source": "https://images.nasa.gov/details/PIA16114"
+  },
+  "nebulae": {
+    "file": "images/nebulae.jpg",
+    "nasa_id": "GSFC_20171208_Archive_e000842",
+    "title": "Hubble Goes High Def to Revisit the Iconic 'Pillars of Creation'",
+    "credit": "NASA / GSFC",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000842"
+  },
+  "gravitational-waves": {
+    "file": "images/gravitational-waves.jpg",
+    "nasa_id": "GSFC_20171208_Archive_e001099",
+    "title": "Neutron Stars Rip Each Other Apart to Form Black Hole",
+    "credit": "NASA / GSFC",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001099"
+  },
+  "dark-matter": {
+    "file": "images/dark-matter.jpg",
+    "nasa_id": "GSFC_20171208_Archive_e002174",
+    "title": "Galaxy Cluster Abell 1689",
+    "credit": "NASA / GSFC",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002174"
+  },
+  "cosmology": {
+    "file": "images/cosmology.jpg",
+    "nasa_id": "ilc_9yr_moll4096",
+    "title": "WMAP 9-Year All-Sky Map of the Cosmic Microwave Background",
+    "credit": "NASA / WMAP Science Team (NASA Science)",
+    "source": "https://science.nasa.gov/mission/wmap/wmap-overview/"
+  },
+  "constellations": {
+    "file": "images/constellations.jpg",
+    "nasa_id": "",
+    "title": "Orion and the Milky Way (Illustration)",
+    "credit": "AstronomyHub illustration",
+    "source": "Original illustration for AstronomyHub"
+  },
+  "exoplanets": {
+    "file": "images/exoplanets.jpg",
+    "nasa_id": "PIA20068",
+    "title": "Hot-Lava World Illustration",
+    "credit": "NASA / JPL",
+    "source": "https://images.nasa.gov/details/PIA20068"
+  },
+  "astrobiology": {
+    "file": "images/astrobiology.jpg",
+    "nasa_id": "PIA26438",
+    "title": "Europa's Mysterious Interior (Artist's Concept)",
+    "credit": "NASA / JPL",
+    "source": "https://images.nasa.gov/details/PIA26438"
+  },
+  "astronomy-history": {
+    "file": "images/astronomy-history.jpg",
+    "nasa_id": "",
+    "title": "A Brass Armillary Sphere (Illustration)",
+    "credit": "AstronomyHub illustration",
+    "source": "Original illustration for AstronomyHub"
+  },
+  "space-missions": {
+    "file": "images/space-missions.jpg",
+    "nasa_id": "SLS_MAF_20260401_ArtemisIILaunch_01",
+    "title": "Artemis II launch",
+    "credit": "NASA / MSFC",
+    "source": "https://images.nasa.gov/details/SLS_MAF_20260401_ArtemisIILaunch_01"
+  },
+  "space-telescopes": {
+    "file": "images/space-telescopes.jpg",
+    "nasa_id": "GSFC_20171208_Archive_e000357",
+    "title": "James Webb Space Telescope Revealed",
+    "credit": "NASA / GSFC",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000357"
+  },
+  "warp-drive": {
+    "file": "images/warp-drive.jpg",
+    "nasa_id": "",
+    "title": "A Spacecraft Inside a Warp Bubble (Illustration)",
+    "credit": "AstronomyHub illustration",
+    "source": "Original illustration for AstronomyHub"
+  },
+  "wormholes": {
+    "file": "images/wormholes.jpg",
+    "nasa_id": "",
+    "title": "A Wormhole Tunnel Opening Onto a Distant Galaxy (Illustration)",
+    "credit": "AstronomyHub illustration",
+    "source": "Original illustration for AstronomyHub"
+  },
+  "multiverse": {
+    "file": "images/multiverse.jpg",
+    "nasa_id": "",
+    "title": "Bubble Universes in a Multiverse (Illustration)",
+    "credit": "AstronomyHub illustration",
+    "source": "Original illustration for AstronomyHub"
+  },
+  "time-travel": {
+    "file": "images/time-travel.jpg",
+    "nasa_id": "",
+    "title": "An Hourglass Clock and a Closed Timeline Loop (Illustration)",
+    "credit": "AstronomyHub illustration",
+    "source": "Original illustration for AstronomyHub"
+  },
+  "quantum-gravity": {
+    "file": "images/quantum-gravity.jpg",
+    "nasa_id": "",
+    "title": "A Quantum Spacetime Lattice (Illustration)",
+    "credit": "AstronomyHub illustration",
+    "source": "Original illustration for AstronomyHub"
+  },
+  "dyson-spheres": {
+    "file": "images/dyson-spheres.jpg",
+    "nasa_id": "",
+    "title": "A Dyson Swarm Around a Star (Illustration)",
+    "credit": "AstronomyHub illustration",
+    "source": "Original illustration for AstronomyHub"
+  },
+  "simulation-hypothesis": {
+    "file": "images/simulation-hypothesis.jpg",
+    "nasa_id": "GSFC_20171208_Archive_e002032",
+    "title": "Discover Supercomputer 4",
+    "credit": "NASA / GSFC",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002032"
+  }
+}
